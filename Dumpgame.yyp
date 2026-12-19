@@ -41,7 +41,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Dumpgame",
   "resources":[
@@ -472,6 +472,7 @@
     {"id":{"name":"spr_fnt_comic","path":"sprites/spr_fnt_comic/spr_fnt_comic.yy",},},
     {"id":{"name":"spr_fnt_dmg","path":"sprites/spr_fnt_dmg/spr_fnt_dmg.yy",},},
     {"id":{"name":"spr_fnt_dotum","path":"sprites/spr_fnt_dotum/spr_fnt_dotum.yy",},},
+    {"id":{"name":"spr_fnt_impact","path":"sprites/spr_fnt_impact/spr_fnt_impact.yy",},},
     {"id":{"name":"spr_fnt_mars","path":"sprites/spr_fnt_mars/spr_fnt_mars.yy",},},
     {"id":{"name":"spr_gabee_eyes_appear","path":"sprites/spr_gabee_eyes_appear/spr_gabee_eyes_appear.yy",},},
     {"id":{"name":"spr_gabee_eyes_jump","path":"sprites/spr_gabee_eyes_jump/spr_gabee_eyes_jump.yy",},},
@@ -549,6 +550,7 @@
     {"id":{"name":"spr_overworld_fog","path":"sprites/spr_overworld_fog/spr_overworld_fog.yy",},},
     {"id":{"name":"spr_overworld_lamp","path":"sprites/spr_overworld_lamp/spr_overworld_lamp.yy",},},
     {"id":{"name":"spr_overworld_lamp2","path":"sprites/spr_overworld_lamp2/spr_overworld_lamp2.yy",},},
+    {"id":{"name":"spr_overworld_lemonstand","path":"sprites/spr_overworld_lemonstand/spr_overworld_lemonstand.yy",},},
     {"id":{"name":"spr_overworld_lever","path":"sprites/spr_overworld_lever/spr_overworld_lever.yy",},},
     {"id":{"name":"spr_overworld_m6_banner","path":"sprites/spr_overworld_m6_banner/spr_overworld_m6_banner.yy",},},
     {"id":{"name":"spr_overworld_m6_mini","path":"sprites/spr_overworld_m6_mini/spr_overworld_m6_mini.yy",},},
@@ -592,6 +594,7 @@
     {"id":{"name":"spr_writer_bubble4","path":"sprites/spr_writer_bubble4/spr_writer_bubble4.yy",},},
     {"id":{"name":"spr_writer_bubble5","path":"sprites/spr_writer_bubble5/spr_writer_bubble5.yy",},},
     {"id":{"name":"spr_writer_textbox","path":"sprites/spr_writer_textbox/spr_writer_textbox.yy",},},
+    {"id":{"name":"Sprite282","path":"sprites/Sprite282/Sprite282.yy",},},
     {"id":{"name":"unused_chara_u_knifepull","path":"sprites/unused_chara_u_knifepull/unused_chara_u_knifepull.yy",},},
     {"id":{"name":"unused_spr_achievement_border","path":"sprites/unused_spr_achievement_border/unused_spr_achievement_border.yy",},},
     {"id":{"name":"unused_spr_achievement_image","path":"sprites/unused_spr_achievement_image/unused_spr_achievement_image.yy",},},

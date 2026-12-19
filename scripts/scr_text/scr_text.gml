@@ -811,7 +811,7 @@ function textdata()
 	text_set("battle_enemy_name_mee6", "MEE6");
     z = 0;
 	i = 0;
-	text_set($"battle_bubble_mee6_{z}_{i++}", "Stop with this already!^1 \\&This isn't funny!"); // inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
+	text_set($"battle_bubble_mee6_{z}_{i++}", "Stop with this already!^1 \\&This is not funny!"); // inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
 	text_set($"battle_bubble_mee6_{z}_{i++}", "What a sick joke!"); // inspired by "What a sick joke" from "Better Call Saul"
 	z += 1;
 	i = 0;
@@ -1238,7 +1238,19 @@ function textdata()
 	text_set("npc_trashguy_1", "* (Actually,^3 it's a gruesome hungry creature pretending&to be a normal trash can...)", "* (Na verdade,^3 é uma faminta besta feroz fingindo ser&uma lata de lixo normal...)");
 	text_set("npc_trashguy_2", "* (Life really takes some&wild turns sometimes...!)", "* (A vida realmente é&inesperada às vezes...!)");
 	// room_corridors_8
-	i = 0;
+    i = 0;
+	text_set($"npc_flitcherlemon_0_{i++}", "* \"Flitcher Lenomade Stan\"^3 \\&* \"Bye 1 For $6\"");
+	text_set($"npc_flitcherlemon_0_{i++}", "* Is he charging six dollars for one second-rate lemonade?!^3 \\&* What on God's green flat Earth is this?!");
+	text_set($"npc_flitcherlemon_0_{i++}", "* ");
+	text_set($"npc_flitcherlemon_0_{i}", "* (Take a lemonade?)");
+	text_set($"npc_flitcherlemon_0_{i}_1", "Yes, buy");
+	text_set($"npc_flitcherlemon_0_{i}_2", "Yes, steal");
+	text_set($"npc_flitcherlemon_0_{i}_3", "No");
+    text_set($"npc_flitcherlemon_0_{++i}", "* (You bought Flitcher's lemonade for :U$6;D.)^3 \\&* (You got :YHomemade Lemonade;D.)");
+    /*
+    Six dollars for one lemonade?! What on God's green flat Earth is this?! That is undeniably a scam!
+    */
+    i = 0;
 	text_set($"savepoint_1_{i++}", "* (Seeing scientifically impossible trees flood the :GCorridors;D with dead leaves...)", "* (Vendo árvores cientificamente impossíveis inundar os :GCorredores;D com folhas...)");
 	text_set($"savepoint_1_{i++}", "* (You wonder if this is all just one giant fever dream.)", "* (Você se pergunta se isso tudo é apenas um longo pesadelo.)"); // "one giant fever dream" references "DELTARUNE" 
 	text_set("room_rat_geno", "* (It's a rat hole.)", "* (É um buraco de rato.)");
@@ -1379,7 +1391,16 @@ function textdata()
 	text_set($"room_trollCell_2_0", "* (It's another prison cell.)^1 \\&* (It also seems empt()");
 	z = 0;
 	i = 0;
-	text_set($"event_troll_{z}_{i++}", "");
+    text_set($"event_troll_{z}_{i++}", "* IMPACT Impact \\&* ABCDEFGHIJKLMNOPQRS abcdefghijklmnopqrs");
+	text_set($"event_troll_{z}_{i++}", "+I1* Are you fucking retarded?^1 \\&* Did you really just punch me?");
+	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 it says here punching is...^1 *checks notes*^1 ... \"abuse\".^1 \\&* Let that sink in.");
+	text_set($"event_troll_{z}_{i++}", "+I1* I didn't grab you with the hand I jerked off,^1 kid.^1 \\&* Unlike you,^3 I have morals.");
+	text_set($"event_troll_{z}_{i++}", "+I1* You're lucky I'm a nice guy.^1 \\&* Do you even know who I am?");
+	text_set($"event_troll_{z}_{i++}", "+I1* I am the most famous man on the internet.^1 \\* And that,^1 that right there,^1 is an understatement.");
+	text_set($"event_troll_{z}_{i++}", "+I1* Ah,^1 of course you had to get offended over minor,^1 inconsequential shit.^1 \\&* Yep,^1 another whiny sissy.^1 *sigh*");
+	text_set($"event_troll_{z}_{i++}", "* ");
+	text_set($"event_troll_{z}_{i++}", "* ");
+	text_set($"event_troll_{z}_{i++}", "* ");
 	// room_corridors_13
 	z = 0;
 	i = 0;
@@ -1451,17 +1472,18 @@ function textdata()
 	text_set("npc_armsguy_exit_fishing_0_1", "* Big Waist Of Time!^3 &* How Dat Fall There Anyway?!", "* Gran Perda Tempo!^3 \\&* Como Iço Cair Ai Memo?!");
 	text_set("npc_armsguy_exit_fishing_0_2", "* ...i already told u&i dont know...", "* ...eu ja disse que eu n sei...");
 	text_set("npc_armsguy_exit_fishing_1_0", "* This Intorelable!", "* Iço Intorelavel!"); // inspired by "This is intolerable" from "Indiana Jones and the Last Crusade"
-	text_set("npc_armsguy_exit_lifting_0_0", "* Me Don Talk Now.^3 \\&* I Gyming.", "* Eu Nn Falar Agr.^3 \\&* Eu Academiando.");
-	text_set("npc_armsguy_exit_lifting_1_0", "* Me Say Me Don Talk&Now Dumbass!!!", "* Eu Dizer Q Eu Nn&Falar Agr Indiota!!!");
-	text_set("npc_armsguy_exit_lifting_2_0", "* Go Away Bro!!!!!!", "* Vai Enbora Man!!!!!!");
-	text_set("npc_armsguy_exit_lifting_3_0", "* I Kill Ya!!!!!!!!!!!!", "* Eu Mater Vc!!!!!!!!!!!!");
-	text_set("npc_armsguy_exit_lifting_4_0", "* Ahhhhhh!!!!!!!!!!!!!!!!!!");
 	text_set("npc_flitcher_exit_0_0", "* (You wave to Flitcher.)^3 &* (It waves back at you.)", "* (Você acena para Flitcher.)^3 \\&* (Ele acena de volta a você.)");
 	text_set("npc_flitcher_exit_0_1", "* (How did it wave back if it doesn't even have hands?)", "* (Como ele acenou de volta&se ele nem mãos tem?)");
 	text_set("npc_flitcher_exit_0_2", "* (This is one of the weirdest mysteries of All Time.)", "* (Este é um dos mistérios&mais esquisitos de&Todos os Tempos.)");
 	text_set("npc_flitcher_exit_1_0", "* Kill me,^2 please...!", "* Por favor,^2 me mata...!");
 	text_set("unused_npc_flitcher_exit_1_0", "* I^4 am^4 deeply disgusted^4 by^4 &your existence.^4 &* Do^4 me a^4 favor^4^4 and^4^4^4^4 die.");
 	text_set("npc_flitcher_exit_geno_0", "* (It's a Flitcher.)", "* (É um Flitcher.)");
+    text_set("npc_trashguy_special_0_0");
+    text_set("npc_armsguy_exit_lifting_0_0", "* Me Don Talk Now.^3 \\&* I Gyming.", "* Eu Nn Falar Agr.^3 \\&* Eu Academiando.");
+	text_set("npc_armsguy_exit_lifting_1_0", "* Me Say Me Don Talk&Now Dumbass!!!", "* Eu Dizer Q Eu Nn&Falar Agr Indiota!!!");
+	text_set("npc_armsguy_exit_lifting_2_0", "* Go Away Bro!!!!!!", "* Vai Enbora Man!!!!!!");
+	text_set("npc_armsguy_exit_lifting_3_0", "* I Kill Ya!!!!!!!!!!!!", "* Eu Mater Vc!!!!!!!!!!!!");
+	text_set("npc_armsguy_exit_lifting_4_0", "* Ahhhhhh!!!!!!!!!!!!!!!!!!");
 	text_set("room_corridors_17_egg.0", "* (It's an egg.)", "* (É um ovo.)");
 	text_set("room_corridors_17_egg.1", "* (It's unclear why there's&an egg beside the tree...)", "* (Não está claro o&porquê de haver um&ovo ao lado da árvore...)"); // from "DELTARUNE"
 	text_set("item_name_brick2",			"Metal Brick",	"Tijolo de Metal");

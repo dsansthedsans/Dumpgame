@@ -209,14 +209,12 @@ if (active == 1)
 		else if (mystage == 2 && ((shaker == undefined) || (shaker != undefined && exists(shaker) == false)))
 		{
             gravity = 0.15;
-			//hspeed = myspeed;
 			afterimage();
-			if (myside == 0 && x >= controller.box_x) || (myside == 1 && x <= controller.box_x)
+			if (myside == 0 && x >= (room_width / 2)) || (myside == 1 && x <= (room_width / 2))
 			{
-				x = controller.box_x;
+				x = (room_width / 2);
 				gravity = 0;
                 speed = 0;
-                //hspeed = 0;
 				if (myside == 0)
 				{
 					audio_play(snd_impactShake, 0, VOLUME_SOUND);

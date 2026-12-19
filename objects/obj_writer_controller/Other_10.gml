@@ -51,6 +51,10 @@ if (msg_format[page] == "textbox") || (msg_format[page] == "textbox_bottom") || 
 		letter_xspace *= 1.5;
 		text_speed = 8;
 	}
+    if (msg_type[page] == "troll" && msg_font[page] == global.fnt_impact)
+    {
+        letter_xspace = 9;
+    }
 	
 	
 	// change text_x if there's face

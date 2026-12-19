@@ -378,6 +378,33 @@ for (var c = 1; c < (text_length + 1); c++)
 		if (_next == "i") || (_cur == "i")
 			letter_xspace -= 2;
 	}
+    if (msg_font[page] == global.fnt_impact)
+    {
+        var _cur = string_char_at(msg[page], c);
+        var _next = string_char_at(msg[page], (c + 1));
+        if (string_upper(_cur) == "E")
+            letter_xspace -= 2;
+        if (_next == "f")
+            letter_xspace += 2;
+        if (_cur == "f")
+            letter_xspace -= 1;
+        if (_cur == "F")
+            letter_xspace -= 2;
+        if (string_upper(_cur) == "I")
+            letter_xspace -= 4;
+        if (_next == "j")
+            letter_xspace -= 1;
+        if (string_upper(_cur) == "J")
+            letter_xspace -= 2;
+        if (_cur == "l")
+            letter_xspace -= 4;
+        if (_cur == "L")
+            letter_xspace -= 2;
+        if (string_upper(_cur) == "M")
+            letter_xspace += 4;
+        if (_cur == "N")
+            letter_xspace += 1;
+    }
 	
 	// execute effects
 	var _floatx = 0;

@@ -11,7 +11,7 @@ if (xscale < 1) || (yscale < 1)
 if ((global.CHARAFRISK_ENABLED == true && string_upper(global.chara_name) == "FRISK") == false && global.chara_facing != -1 && global.chara_facing != SIT) || (sprite_index == spr_chara_r_prejump) || (sprite_index == spr_chara_r_jump) || (sprite_index == spr_chara_r_fallhold) || (sprite_index == spr_chara_r_fall)
 {
 	var _extrayfactor = 0;
-	if (image_index >= 1 && image_index < 2) || (image_index >= 3 && image_index < 4)
+	if (floor(image_index) == 1) || (floor(image_index) == 3)//(image_index >= 1 && image_index < 2) || (image_index >= 3 && image_index < 4)
 		_extrayfactor = 1;
 	if (global.chara_facing == FALLEN) || (sprite_index == spr_chara_r_prejump) || (sprite_index == spr_chara_r_jump) || (sprite_index == spr_chara_r_fallhold) || (sprite_index == spr_chara_r_fall)
 		_extrayfactor = 0;

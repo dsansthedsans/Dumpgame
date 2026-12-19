@@ -890,22 +890,23 @@ function TEXT()
 	// room_corridors_11_trollStairs
 	if (string_starts_with(text, "event_trollStairs_") == true) || (string_starts_with(text, "room_trollCell_") == true) || (string_starts_with(text, "event_troll_") == true)
 	{
-		
+		/*
 		var _text_type = "event_trollStairs";
 		if (string_starts_with(text, "room_trollCell_") == true)
 			_text_type = "room_trollCell";
 		if (string_starts_with(text, "event_troll_") == true)
 			_text_type = "event_troll";
+        */
 		var _text_index = string_char_at(text, string_length(text));
 		for (var i = 0; i < 99; i++)
 		{
-			var _msg_id = $"{_text_type}_{_text_index}_{i}";
+			var _msg_id = $"{text}_{i}"//$"{_text_type}_{_text_index}_{i}";
 			var _msg = text_get(_msg_id);
 			if (_msg == undefined) || (_msg == "Salenis")
 				break;
 			msg[i] = _msg;
 		}	
-		if (_text_type == "event_trollStairs")
+		if (string_starts_with(text, "event_trollStairs_") == true) //if (_text_type == "event_trollStairs")
 		{
 			msg_face[0] = spr_dialogface_m6_neutral;
 			msg_sound[0] = snd_writerMee6;
@@ -918,9 +919,10 @@ function TEXT()
 				break;
 			}
 		}
-		else if (_text_type == "event_troll")
+		else if (string_starts_with(text, "event_troll_") == true) //if (_text_type == "event_troll")
 		{
-			//msg_font[0] = ;
+            msg_type[0] = "troll";
+			msg_font[0] = global.fnt_impact;
 			msg_sound[0] = [snd_writerTroll_0, snd_writerTroll_1];
 		}
 	}
