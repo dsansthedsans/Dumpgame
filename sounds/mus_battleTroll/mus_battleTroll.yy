@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":124.47585,
+  "duration":144.77061,
   "exportDir":"audio",
   "name":"mus_battleTroll",
   "parent":{

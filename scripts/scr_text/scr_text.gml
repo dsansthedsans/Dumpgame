@@ -855,7 +855,8 @@ function textdata()
 	text_set($"battle_main_troll_{i++}", "* (You feel TROLLFACE's sins crawling on your back.)"); // References "You felt your sins crawling on your back" from "UNDERTALE"
 	text_set($"battle_main_troll_{i++}", "* (You feel hands wrap around your waist from behind.)^3 &* (But no one was there.)");
 	text_set("battle_act_result_troll_0_0", "* \"TROLLFACE\" :R[19 ATK;D | :B28 DEF];D^3 &* [...]");
-	text_set($"battle_bubble_troll_0_0", "+S5LAUGH OUT LOUD AND DIE INSIDE");
+    text_set($"battle_bubble_troll_0", "+I1LAUGH OUT LOUD AND DIE INSIDE");
+    text_set($"battle_bubble_troll_1", "+I1What the actual fuck?^1 Are you retarded?^1 Kill yourself.");
 		// Toilet's battle (Unused)
 	text_set("battle_enemy_name_toilet", "Toilet");
     text_set("battle_main_toilet", "* (A toilet stands in the way.)");
@@ -1374,13 +1375,16 @@ function textdata()
 	// room_corridors_11_trollStairs
 	z = 0;
 	i = 0;
-	text_set($"event_trollStairs_{z}_{i++}", "* We do not belong here.^1 \\&* This place is dangerous.");
+	text_set($"event_trollStairs_{z}_{i++}", "* We do not belong here.^1 \\&* This place is unsafe.");
 	text_set($"event_trollStairs_{z}_{i++}", "* We must exit the :GCorridors;D,^3 not go&down rabbit holes.");
 	text_set($"event_trollStairs_{z}_{i++}", "* It would be a crime&to not turn around."); // inspired by "turn around, kid. it'd be a crime." from "Stronger Than You (Sans Parody)"
 	z += 1;
 	i = 0;
 	text_set($"event_trollStairs_{z}_{i++}", "* You do not understand,^1 do you,^1 human?"); // inspired by "Understand, human?" from "UNDERTALE" (2015)
-	text_set($"event_trollStairs_{z}_{i++}", "* He will traumatize you,^1 forever.");
+	text_set($"event_trollStairs_{z}_{i++}", "* A monstrous creature lies imprisoned deep inside this chamber.");
+	text_set($"event_trollStairs_{z}_{i++}", "* His inexcusable,^3 \\&despicable actions&have led to his demise.");
+	text_set($"event_trollStairs_{z}_{i++}", "* If you proceed along the path you are on now, ..."); // Inspired by "if you keep going the way you are now... you're gonna have a bad time." from "UNDERTALE" (2015)
+	text_set($"event_trollStairs_{z}_{i++}", "* ... he will&traumatize&you forever.");
 	z += 1;
 	i = 0;
 	text_set($"event_trollStairs_{z}_{i++}", "* ... I refuse to feed your insanity,^3 :@@{name};D...!");
@@ -1391,10 +1395,10 @@ function textdata()
 	text_set($"room_trollCell_2_0", "* (It's another prison cell.)^1 \\&* (It also seems empt()");
 	z = 0;
 	i = 0;
-	text_set($"event_troll_{z}_{i++}", "+I1* ARE.^1^3 YOU.^1^3 FUCKING.^1^3 RETARDED?^1^3 \\&* Did you Really just Punch me?");
-	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 that's Intriguing.^1 \\&* It says Here punching Is...^1^3 *checks notes*^1^3 ... \"ABUSE\"!"); // Inspired by a Twitter thread meme with "Hmm, that's weird. It says right here jokes are supposed to be, *checks notes* 'Funny'."
-	text_set($"event_troll_{z}_{i++}", "+I1* And here It is,^3 Ladies and Gentlemen,^1 World's Biggest retard.^1^3 *slow clap*");
-	text_set($"event_troll_{z}_{i++}", "+I1* I didn't Grab you With the Hand I jerked Off,^1 kid.^1 \\&* Unlike you,^3 I have MORALS."); // Inspired by YandereDev's "I hope he didn’t slap me with the hand that he jerked off with"
+	text_set($"event_troll_{z}_{i++}", "+I1* ARE.^1 YOU.^1 FUCKING.^1 RETARDED?^1 \\&* Did you Really just Punch me?");
+	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 that's Weird.^1 \\&* It says Here punching Is...^1^3 *checks notes*^1^3 ... \"ABUSE\"!"); // Inspired by a Twitter thread meme with "Hmm, that's weird. It says right here jokes are supposed to be, *checks notes* 'Funny'."
+	text_set($"event_troll_{z}_{i++}", "+I1* And there It is,^3 Ladies and Gentlemen,^1 World's Biggest retard.^1^3 *slow clap*");
+	text_set($"event_troll_{z}_{i++}", "+I1* Look,^1 kid,^1 I didn't Grab you With the Hand I jerked Off.^1 \\&* Unlike you,^3 I have MORALS."); // Inspired by YandereDev's "I hope he didn’t slap me with the hand that he jerked off with"
 	text_set($"event_troll_{z}_{i++}", "+I1* How I pity Your ignorance.^1 \\&* Your lucky I'm a Nice Guy.^1 \\&* Do you Even know Who I am?");
 	text_set($"event_troll_{z}_{i++}", "+I1* I am the MOST FAMOUS&MAN on the INTERNET!^1 \\&* And that's an \\understatement!"); // References the meme of realistic Trollface saying "Hey! You might know me already, but I’m here to introduce myself as the most famous man on the internet."
 	text_set($"event_troll_{z}_{i++}", "+I1* Not only I'm Very Smart^1^3 (my IQ is over 50)^1^3 but I'm also");
@@ -1505,7 +1509,7 @@ function textdata()
 	text_set($"room_corridors_18_sign.{i++}_geno", text_get("room_stairssign_0_geno", "enUS"), text_get("room_stairssign_0_geno", "ptBR"));
 	text_set("event_gabee_chase.0.0", "* This is it.", "* Essa é a hora&da verdade.");
 	text_set("event_gabee_chase.0.1", "* The exit is at the end of this corridor.", "* A saída está no fim deste corredor.");
-	text_set("event_gabee_chase.0.2", "* Before we continue,^1 I have a question for you.", "* Antes de continuarmos,^1 tenho uma pergunta.");
+	text_set("event_gabee_chase.0.2", "* Before we proceed,^1 I have a question for you.", "* Antes de prosseguirmos,^1 tenho uma pergunta.");
 	text_set("event_gabee_chase.0.3", "* You do remember how :Y[Battle Together];D&works,^2 correct?", "* Você se recorda de como jogar :Y[Battle Together];D,^2 correto?");
 	text_set("event_gabee_chase.0.4", "* ...");
 	text_set("event_gabee_chase.0.5", "* ...^3 No!^1 Nothing!^2 \\&* I was curious,^1 &that is all.", "* ...^3 Não!^1 Nada!^2 \\&* Eu estava curioso,^1 apenas.");

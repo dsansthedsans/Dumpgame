@@ -16,13 +16,13 @@ if (global.CHARAFRISK_ENABLED == true && string_upper(global.chara_name) == "FRI
 	sprite[SIT]		= spr_charaFrisk_sit;
 }
 
-if (afktime >= afkmaxtime && chara_murder() < 1)
+if (afktime >= afkmaxtime && chara_murder() < 1 && room != room_corridors_1_5 && room != room_corridors_11_trollStairs && room != room_corridors_18)
 {
 	if (global.chara_facing != SIT)
 	{
 		xscale = 0.75;
 		yscale = 0.5;
-		audio_play(snd_splat, 0, VOLUME_SOUND);
+		audio_play(snd_impactSplat, 0, VOLUME_SOUND);
 	}
 	global.chara_facing = SIT;
 }

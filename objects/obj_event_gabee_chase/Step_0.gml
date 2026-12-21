@@ -100,7 +100,7 @@ if (con == 13.5)
 {
 	party_facing(0, -1);
 	m6.sprite_index = spr_m6_r_sadTense_talk;
-	audio_play(snd_splatBubble, false, VOLUME_SOUND);
+	audio_play(snd_impactBubble, false, VOLUME_SOUND);
 	alarm[2] = round(60 * 1.5);
 	con = 14;
 }

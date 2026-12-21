@@ -119,6 +119,13 @@ if (msg_format[page] == "bubble")
 		text_speed = 3;
 		//letter_xspace = 12;
 	}
+    if (msg_type[page] == "troll" && msg_font[page] == global.fnt_impact)
+    {
+        text_x -= 1;
+        text_y += 2;
+        letter_xspace = 9 * (1.5 - 0.125);
+        letter_yspace = 18 * 1.125;
+    }
 	
 	if (bubble_spr == spr_writer_bubble1)
 	{

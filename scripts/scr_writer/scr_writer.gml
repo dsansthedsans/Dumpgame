@@ -30,8 +30,8 @@ function TEXT()
 	// room_corridors_1
 	if (text == "room_lamp")
 		msg[0] = text_get($"room_lamp_0{(chara_murder() < 1) ? "" : "_geno"}");
-	if (text == "room_brokenlamp")
-		msg[0] = text_get($"{text}{(chara_murder() < 1) ? "" : "_geno"}");
+	if (text == "room_brokenlamp") || (text == "room_brokenlamp_geno")
+		msg[0] = text_get($"{text}{(chara_murder() < 1 || text == "room_brokenlamp_geno") ? "" : "_geno"}");
 	// room_corridors_1_5
 	if (string_starts_with(text, "room_rockpile_") == true)
 	{
@@ -890,13 +890,6 @@ function TEXT()
 	// room_corridors_11_trollStairs
 	if (string_starts_with(text, "event_trollStairs_") == true) || (string_starts_with(text, "room_trollCell_") == true) || (string_starts_with(text, "event_troll_") == true)
 	{
-		/*
-		var _text_type = "event_trollStairs";
-		if (string_starts_with(text, "room_trollCell_") == true)
-			_text_type = "room_trollCell";
-		if (string_starts_with(text, "event_troll_") == true)
-			_text_type = "event_troll";
-        */
 		var _text_index = string_char_at(text, string_length(text));
 		for (var i = 0; i < 99; i++)
 		{
@@ -906,16 +899,29 @@ function TEXT()
 				break;
 			msg[i] = _msg;
 		}	
-		if (string_starts_with(text, "event_trollStairs_") == true) //if (_text_type == "event_trollStairs")
+		if (string_starts_with(text, "event_trollStairs_") == true)
 		{
-			msg_face[0] = spr_dialogface_m6_neutral;
-			msg_sound[0] = snd_writerMee6;
+            msg_talker[0] = global.party[0];
 			switch (_text_index)
 			{
+                case 0:
+                    msg_face[0] = spr_dialogface_m6_neutral;
+                    msg_sound[0] = snd_writerMee6;
+                    msg_format[0] = "textbox_bottom";
+                break;
+                case 1:
+                    msg_face[0] = spr_dialogface_m6_neutralTense;
+                    msg_face[1] = spr_dialogface_m6_neutral;
+                    msg_face[3] = spr_dialogface_m6_neutralTense;
+                    msg_face[4] = spr_dialogface_m6_neutral;
+                    msg_sound[0] = snd_writerMee6_tense;
+                    msg_format[0] = "textbox_bottom";
+                break;
 				case 2:
-				msg[0] = string_replace(msg[0], "{name}", global.chara_name);
-				msg_face[0] = -1;
-				msg_sound[0] = snd_writerMee6_angry;
+    				msg[0] = string_replace(msg[0], "{name}", global.chara_name);
+    				msg_face[0] = -1;
+    				msg_sound[0] = snd_writerMee6_angry;
+                    msg_format[0] = "textbox_bottom";
 				break;
 			}
 		}
@@ -1453,8 +1459,10 @@ function TEXT()
 		}
 		if (string_starts_with(text, "battle_bubble_troll_") == true) // TROLLFACE
 		{
-			msg[0] = text_get("battle_bubble_troll_0_0");
-			msg_sound[0] = [snd_writerTroll_0, snd_writerTroll_1];
+			msg[0] = text_get($"battle_bubble_troll_{choose(0, 1)}");
+            msg_type[0] = "troll";
+            msg_font[0] = global.fnt_impact;
+            msg_sound[0] = [snd_writerTroll_0, snd_writerTroll_1];
 		}
 	}
 	else if (string_starts_with(text, "battle_") == 1) // battlebox

@@ -18,6 +18,42 @@ if (type == 1)
 		_obj.image_blend = make_color_hsv(0, 0, variable_instance_get(id, _val));
 	}
 }
+if (type == 1.5)
+{
+    for (var i = 0; i < (1 + (global.flag[2] == 1 && global.party[0] != -1 && exists(global.party[0]) == true)); i++)
+	{
+        var _object = chara;
+        var _variable = "chara_color";
+        if (i == 1)
+        {
+            _object = m6;
+            _variable = "m6_color";
+        }
+        var _colorTarget = 1;
+        if (_object.y >= leftY && _object.y <= (leftY + leftHeight + 10))
+            _colorTarget = ((leftX - _object.x) / 75);
+        if (_object.y >= rightY && _object.y <= (rightY + rightHeight + 2))
+            _colorTarget = ((_object.x - rightX) / 75);
+        variable_instance_set(id, _variable, lerp(variable_instance_get(id, _variable), clamp(_colorTarget, 0, 1), 0.35));
+        _object.image_blend = make_color_hsv(0, 0, (255 * (1 - (0.75 * variable_instance_get(id, _variable)))));
+    }
+    if (rightStage == 1)
+    {
+        audio_play(snd_doorAutoOpen, false, VOLUME_SOUND);
+        rightStage += 1;
+    }
+    if (rightStage == 2)
+    {
+        rightHeight += 1.375;
+        if (rightHeight >= rightHeightMax)
+        {
+            audio_play(snd_impactShut, false, VOLUME_SOUND);
+            shakescreen(2, 2); 
+            rightHeight = rightHeightMax;
+            rightStage += 1;
+        }
+    }
+}
 if (type == 2)
 {
 	var _length = 1;

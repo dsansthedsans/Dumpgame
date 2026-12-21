@@ -1,18 +1,18 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_splat_reversed",
+  "%Name":"snd_creepyDisturbing",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
   },
   "bitDepth":1,
-  "channelFormat":0,
+  "channelFormat":1,
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.62403625,
+  "duration":16.803991,
   "exportDir":"",
-  "name":"snd_splat_reversed",
+  "name":"snd_creepyDisturbing",
   "parent":{
     "name":"[!] audio",
     "path":"folders/[!] audio.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_splat_reversed.wav",
+  "soundFile":"snd_creepyDisturbing.ogg",
   "volume":1.0,
 }

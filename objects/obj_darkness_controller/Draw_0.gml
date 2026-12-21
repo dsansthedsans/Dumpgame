@@ -23,17 +23,28 @@ if (type == 1)
 }
 if (type == 1.5)
 {
-    draw_set_color(c_black);
-	for (var i = 0; i < room_width; i++)
+    draw_sprite_ext(spr_overworld_signStop, 0, 60, 280, 1, 1, 90, global.c_gray, 0.75);
+    // Top darkness
+    draw_sprite_stretched_ext(spr_singlepixel, 0, 0, 0, room_width, leftY, c_black, 0.75);
+    // Entrance static darkness
+    draw_sprite_stretched_ext(spr_singlepixel, 0, 0, leftY, (leftX - 75), leftHeight, c_black, 0.75);
+    // Middle darkness
+    draw_sprite_stretched_ext(spr_singlepixel, 0, 0, (leftY + leftHeight), room_width, (rightY - (leftY + leftHeight)), c_black, 0.75);
+    // Exit static darkness
+    draw_sprite_stretched_ext(spr_singlepixel, 0, 0, rightY, rightX, rightHeightMax, c_black, 0.75);
+    draw_sprite_stretched_ext(spr_singlepixel, 0, (rightX + 75), rightY, (room_width - rightX - 75), rightHeightMax, c_black, 0.75);
+    draw_sprite_stretched_ext(spr_singlepixel, 0, rightX, rightY, 75, ((rightHeightMax - rightHeight) / 2), c_black, 0.75);
+    draw_sprite_stretched_ext(spr_singlepixel, 0, rightX, (rightY + (rightHeightMax / 2) + (rightHeight / 2)), 75, ((rightHeightMax - rightHeight) / 2), c_black, 0.75);
+    // Bottom darkness
+    draw_sprite_stretched_ext(spr_singlepixel, 0, 0, (rightY + rightHeightMax), room_width, (room_height - (rightY + rightHeightMax)), c_black, 0.75);
+    // Entrance and exit fading darknesses
+    for (var i = 0; i < 75; i++)
 	{
-		draw_set_alpha(clamp((0.075 + (0.0075 * i)), 0, 0.75));
-		draw_rectangle((leftX - i), leftY, (leftX - i), (leftY + leftHeight), false);
-        draw_rectangle((40 + i), 260, (40 + i), 299, false);
-	}
-    draw_set_alpha(0.75);
-	draw_rectangle(0, 0, leftX, (leftY - 1), false);
-	draw_rectangle(0, (leftY + leftHeight + 1), leftX, 259, false);
-	draw_rectangle(0, 300, leftX, room_height, false);
+        // Entrance fading darkness
+        draw_sprite_stretched_ext(spr_singlepixel, 0, (leftX - i - 1), leftY, 1, leftHeight, c_black, (0.01 * i));
+        // Exit fading darkness
+        draw_sprite_stretched_ext(spr_singlepixel, 0, (rightX + i), (rightY + (rightHeightMax / 2) - (rightHeight / 2)), 1, rightHeight, c_black, (0.01 * i));
+    }
 }
 if (type == 2)
 {

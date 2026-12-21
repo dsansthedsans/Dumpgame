@@ -94,7 +94,15 @@ if (room != room_battle && exists(obj_battle_quicker) == false && room != room_o
         // TROLLFACE
         if (room == room_corridors_11_trollStairs)
         {
-            music_set(0, ((chara_murder() < 2) ? mus_worldCorridors_echo : mus_worldCorridors_genoEcho), (0.75 * clamp(((obj_chara.x / (room_width / 2)) - 1), 0, 1)),,, (1 - (0.025 * (chara_murder() == 1)) + (0.025 * (chara_murder() == 3))),, 1);
+            music_set(0, ((chara_murder() < 2) ? mus_worldCorridors_echo : mus_worldCorridors_genoEcho), ((obj_chara.x - (room_width / 2)) / (room_width / 2)), , , (1 - (0.025 * (chara_murder() == 1)) + (0.025 * (chara_murder() == 3))),, 1);
+            //music_set(1, snd_creepyDisturbing, ((room_width - obj_chara.x) / room_width), 2, true, 0.5, , 4);
+			//global.music_volumetype[1] = VOLUME_SOUND;
+            if (exists(obj_writer_controller) == true && obj_writer_controller.text == "event_troll_0")
+            {
+                music_set(0, mus_eventTroll);
+                music_set(1, -1);
+                music_set(2, -1);
+            }
         }
 		// CAPTCHA 3
 		if (room == room_corridors_14 && chara_murder() < 2)
@@ -194,14 +202,14 @@ if (room != room_battle && exists(obj_battle_quicker) == false && room != room_o
 			if (global.flag[62] == 0.5)
 				music_set(0, mus_eventChapter2, , , , (0.5 + 0.25 - (0.025 * (chara_murder() >= 1))), false);
 			music_set(1, snd_ambienceWind, , 2, true, 0.5, , 4);
-			music_set(2, snd_impactTitle, , 2, true, 0.35, , 4);
-			global.music_volumetype[1] = VOLUME_SOUND;
+            global.music_volumetype[1] = VOLUME_SOUND;
+            music_set(2, snd_impactTitle, , 2, true, 0.35, , 4);
 			global.music_volumetype[2] = VOLUME_SOUND;
 		}
 		if (room == room_cave_2)
 		{
 			if (global.flag[71] != 0.5)
-				music_set(0, mus_worldCave_echo, (0.5 * ((room_height - obj_chara.y) / room_height)),,, (1 - (0.025 * (chara_murder() >= 1))),, 1);
+				music_set(0, mus_worldCave_echo, ((room_height - obj_chara.y) / room_height),,, (1 - (0.025 * (chara_murder() >= 1))),, 1);
 			music_set(2, -1);
 		}
 		if (room == room_cave_3)

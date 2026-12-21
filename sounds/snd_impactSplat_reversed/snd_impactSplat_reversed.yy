@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_impactPunch",
+  "%Name":"snd_impactSplat_reversed",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.37732425,
+  "duration":0.62403625,
   "exportDir":"",
-  "name":"snd_impactPunch",
+  "name":"snd_impactSplat_reversed",
   "parent":{
     "name":"[!] audio",
     "path":"folders/[!] audio.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_impactPunch.wav",
+  "soundFile":"snd_impactSplat_reversed.wav",
   "volume":1.0,
 }

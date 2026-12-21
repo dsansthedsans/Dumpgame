@@ -50,7 +50,7 @@ function party_type(_type)
 }
 function party_typeM6_isSerious()
 {
-	return (room == room_corridors_2 && global.flag[2] == 0.125) || (global.flag[72] != undefined && global.flag[72] > 0) || (room == room_corridors_18);
+	return (room == room_corridors_2 && global.flag[2] == 0.125) || (global.flag[72] != undefined && global.flag[72] > 0) || (room == room_corridors_11_trollStairs) || (room == room_corridors_18);
 }
 
 function party_change(_index, _movetype, _movetype_targetside)

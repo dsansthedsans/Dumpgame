@@ -449,7 +449,7 @@ for (var c = 1; c < (text_length + 1); c++)
 	}
 	if (impacting > 0 && impact_change == true && impact_time[c] > 0)
 	{
-		var _amt = 0.75//0.875;
+		var _amt = 0.75;
 		impact_x[c] = choose(_amt, 0);
 		impact_y[c] = choose(_amt, 0);
 		impact_time[c] -= 1;
@@ -462,8 +462,12 @@ for (var c = 1; c < (text_length + 1); c++)
 		draw_set_font(msg_font[page]);
 		draw_set_alpha(alpha);
 		var _text_x = (_bonusx + round(text_x) + shake_x[c] + _floatx + impact_x[c]);
-		var _text_y = (_bonusy + round(text_y) + shake_y[c] + _floaty + impact_y[c])
-		draw_text_color(_text_x, _text_y, string_char_at(msg[page], c), text_color[1], text_color[1], text_color[0], text_color[0], alpha);
+		var _text_y = (_bonusy + round(text_y) + shake_y[c] + _floaty + impact_y[c]);
+		//draw_text_color(_text_x, _text_y, string_char_at(msg[page], c), text_color[1], text_color[1], text_color[0], text_color[0], alpha);
+        var _text_scale = 1;
+        if (room == room_battle && msg_font[page] == global.fnt_impact)
+            _text_scale = 1.5;
+        draw_text_transformed_color(_text_x, _text_y, string_char_at(msg[page], c), _text_scale, _text_scale, 0, text_color[1], text_color[1], text_color[0], text_color[0], alpha);
 		text_x += letter_xspace;
 	}
 }

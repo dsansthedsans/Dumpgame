@@ -119,7 +119,7 @@ if (active == 1)
 				audio_play(snd_jingleSucess, false, VOLUME_SOUND);
 				punched = 1;
 				punchtime = 60;
-				audio_play(snd_impactPunch, false, VOLUME_SOUND);
+				audio_play(snd_impactPunchWeak, false, VOLUME_SOUND);
 				tookslime = 0;
 			}
 		}

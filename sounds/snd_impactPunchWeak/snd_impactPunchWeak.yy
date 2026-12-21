@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_splat",
+  "%Name":"snd_impactPunchWeak",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.62403625,
+  "duration":0.37732425,
   "exportDir":"",
-  "name":"snd_splat",
+  "name":"snd_impactPunchWeak",
   "parent":{
     "name":"[!] audio",
     "path":"folders/[!] audio.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_splat.wav",
+  "soundFile":"snd_impactPunchWeak.wav",
   "volume":1.0,
 }

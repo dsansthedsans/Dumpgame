@@ -1,18 +1,18 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_splatBubble",
+  "%Name":"snd_creepyTone",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
   },
   "bitDepth":1,
-  "channelFormat":0,
+  "channelFormat":1,
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.8,
+  "duration":1.8300227,
   "exportDir":"",
-  "name":"snd_splatBubble",
+  "name":"snd_creepyTone",
   "parent":{
     "name":"[!] audio",
     "path":"folders/[!] audio.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_splatBubble.wav",
+  "soundFile":"snd_creepyTone.ogg",
   "volume":1.0,
 }

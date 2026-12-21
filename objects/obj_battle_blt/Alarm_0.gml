@@ -61,7 +61,7 @@ if (type >= 1.0 && type < 2)
 	speedadd = random_range(0.01, 0.03);
     if (type == 1.1) || (type == 1.2)
         speedadd *= 0.75;
-	audio_play(snd_splatBubble, false, VOLUME_SOUND,,,, (1.25 + random_range(-0.1, 0.1) - (0.5 * (type == 1.1))));
+	audio_play(snd_impactBubble, false, VOLUME_SOUND,,,, (1.25 + random_range(-0.1, 0.1) - (0.5 * (type == 1.1))));
 }
 // Armsguy
 if (type == 2.0)

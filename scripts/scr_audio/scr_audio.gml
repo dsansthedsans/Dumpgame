@@ -30,6 +30,8 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 		if (_asset == snd_writerMee6) || (_asset == snd_writerMee6_tense) || (_asset == snd_writerMee6_angry)
 		{
 			_volume *= 0.35;
+            if (_asset == snd_writerMee6_tense)
+                _volume *= 1.25;
 			if (object_index == obj_writer_controller && msg_face[page] == -1)
 				_volume /= 2;
 		}
@@ -55,7 +57,7 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.375;
 		if (_asset == snd_writerGabee) || (_asset == snd_writerDsans)
 			_volume /= 5;
-		if (_asset == snd_splat) || (_asset == snd_splat_reversed)
+		if (_asset == snd_impactSplat) || (_asset == snd_impactSplat_reversed)
 			_volume *= 0.5;
 		if (_asset == snd_impactBluh)
 		{
@@ -101,7 +103,7 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.25;
 		if (_asset == snd_shriekCat)
 			_volume *= 0.5;
-		if (_asset == snd_splatBubble)
+		if (_asset == snd_impactBubble)
 			_volume *= 0.5;
 		if (_asset == snd_jingleHypnosis)
 			_volume *= 0.5;
@@ -131,6 +133,8 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.5;
 		if (_asset == snd_writer_0)
 			_volume *= 0.875;
+        if (_asset == snd_impactShut)
+            _volume *= 0.5;
 	}
 	if (_volume_type == VOLUME_MUSIC)
 	{
@@ -150,6 +154,8 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 1.25;
 		if (_asset == mus_eventChapter2)
 			_volume *= 4;
+        if (_asset == mus_worldCave_echo)
+            _volume *= 0.5;
 		if (_asset == mus_worldCave)
 			_volume *= 1.125;
 		if (_asset == mus_hurryIntro_0)
@@ -167,7 +173,7 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 		if (_asset == mus_eventBrock_sad)
 			_volume *= 1;
         if (_asset == mus_eventTroll)
-            _volume *= 0.5;
+            _volume *= 0.75;
 	}
 	_volume *= (global.volume[_volume_type] * global.volume[VOLUME_MASTER]);
 	if (_fadein == 1)
@@ -211,7 +217,7 @@ function audio_play(_audio, _loop = false, _volume_type = VOLUME_MASTER, _gain =
 	thisaudio = audio_play_sound(_audio, 80, _loop);
 	audio_gain(thisaudio, _gain, _gain_time, _gain_fadein, _volume_type);
 	audio_pitch(thisaudio, _pitch);
-	if (_audio == snd_splat_reversed)
+	if (_audio == snd_impactSplat_reversed)
 		audio_sound_set_track_position(thisaudio, 0.2);
 	return thisaudio;
 }

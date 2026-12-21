@@ -1,9 +1,9 @@
 if (global.visualeff == true)
 {
-	x += 0.25;
+	x += speedy;
 	if (x >= (xstart + sprite_width))
 		x = xstart;
-	y += 0.25;
+	y += speedy;
 	if (y >= (ystart + sprite_height))
 		y = ystart;
 }

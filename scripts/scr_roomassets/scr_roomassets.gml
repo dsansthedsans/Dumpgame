@@ -197,6 +197,11 @@ function room_interact()
 		if (x == 480 && y == 120)
 			text = "room_trollwall";
 	}
+    if (room == room_corridors_11_trollStairs)
+    {
+        if (x == 55)
+            text = "room_brokenlamp_geno";
+    }
 	if (room == room_corridors_13)
 	{
 		if (x == 95 && y == 350)
@@ -611,6 +616,16 @@ function room_solid()
 				destroy(id);
 		}
 	}
+    if (room == room_corridors_11_trollStairs)
+    {
+        if (x == 55)
+        {
+            x -= 2;
+            sprite_index = spr_overworld_lamp;
+            image_index = 4;
+            image_blend = make_colour_hsv(0, 0, 255 * 0.25);
+        }
+    }
 	if (room == room_corridors_13)
 	{
 		if (x == 10 && y == 300) || (x == 90 && y == 180) || (x == 210 && y == 180) || (x == 130 && y == -5)

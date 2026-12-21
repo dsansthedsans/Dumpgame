@@ -12,11 +12,19 @@ if (room == room_corridors_1_5)
 }
 else if (room == room_corridors_11_trollStairs)
 {
-	depth = -room_height;
 	type = 1.5;
-	leftX = 400;
+    chara_color = 0;
+    m6_color = 0;
+    // right shadow (i'm stupid)
+	leftX = room_width;
 	leftY = 40;
-	leftHeight = 99;
+	leftHeight = 100;
+    // left shadow (i'm stupid)
+    rightX = 40;
+    rightY = 255;
+    rightHeight = 0;
+    rightHeightMax = 50;
+    rightStage = 0;
 }
 else if (room == unused_room_corridors_16_B)
 {

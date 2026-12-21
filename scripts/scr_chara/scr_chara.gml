@@ -217,6 +217,8 @@ function chara_room()
 			xx = 20;
 			yy = 140;
 		}
+        if (room == room_corridors_11)
+            rm = room_corridors_13;
 		if (room == room_corridors_14)
 		{
 			xx = 480;
@@ -273,6 +275,7 @@ function chara_room()
 		{
 			xx = 980;
 			yy = 140;
+            rm = room_corridors_11;
 		}
 		if (room == unused_room_corridors_16_A) || (room == unused_room_corridors_16_B)
 		{

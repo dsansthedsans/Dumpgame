@@ -285,11 +285,11 @@ if (global.chara_move == 1)
 		image_speed = curimgspeed;
 		if (moving == 0)
 			image_index = 1;
-		if (afktime >= afkmaxtime && chara_murder() < 1)
+		if (afktime >= afkmaxtime && global.chara_facing == SIT && chara_murder() < 1)
 		{
 			xscale = 0.75;
 			yscale = 0.5;
-			audio_play(snd_splat_reversed, 0, VOLUME_SOUND);
+			audio_play(snd_impactSplat_reversed, 0, VOLUME_SOUND);
 		}
 		afktime = 0;
 		moving = 1;
