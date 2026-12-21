@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mus_worldCorridors_genoEcho",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":18.087664,
+  "exportDir":"audio",
+  "name":"mus_worldCorridors_genoEcho",
+  "parent":{
+    "name":"compressed",
+    "path":"folders/[!] audio/compressed.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_worldCorridors_genoEcho.mp3",
+  "volume":1.0,
+}

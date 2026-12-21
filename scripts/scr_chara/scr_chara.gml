@@ -383,7 +383,10 @@ function chara_stepping()
 	|| (room == room_corridors_18)
 	|| (array_get_index(global.room_order, room) >= array_get_index(global.room_order, room_cave_1))
 	|| (object_index == obj_chara && inwater == 1)
-		stepplay = 1;
+    {
+        if (room != room_corridors_11_trollStairs)
+            stepplay = 1;
+    }
 }
 function chara_damage()
 {

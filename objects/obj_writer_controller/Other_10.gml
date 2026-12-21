@@ -53,6 +53,7 @@ if (msg_format[page] == "textbox") || (msg_format[page] == "textbox_bottom") || 
 	}
     if (msg_type[page] == "troll" && msg_font[page] == global.fnt_impact)
     {
+        text_y += 4;
         letter_xspace = 9;
     }
 	

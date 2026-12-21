@@ -393,7 +393,7 @@ for (var c = 1; c < (text_length + 1); c++)
         if (string_upper(_cur) == "I")
             letter_xspace -= 4;
         if (_next == "j")
-            letter_xspace -= 1;
+            letter_xspace -= 2;
         if (string_upper(_cur) == "J")
             letter_xspace -= 2;
         if (_cur == "l")
@@ -404,6 +404,12 @@ for (var c = 1; c < (text_length + 1); c++)
             letter_xspace += 4;
         if (_cur == "N")
             letter_xspace += 1;
+        if (_next == "T")
+            letter_xspace += 0;
+        if (_cur == "t")
+            letter_xspace -= 2;
+        if (string_upper(_cur) == "W")
+            letter_xspace += 4;
     }
 	
 	// execute effects
@@ -443,7 +449,7 @@ for (var c = 1; c < (text_length + 1); c++)
 	}
 	if (impacting > 0 && impact_change == true && impact_time[c] > 0)
 	{
-		var _amt = 0.875;
+		var _amt = 0.75//0.875;
 		impact_x[c] = choose(_amt, 0);
 		impact_y[c] = choose(_amt, 0);
 		impact_time[c] -= 1;

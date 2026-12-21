@@ -39,7 +39,7 @@ function textdata()
 	var i, z, c;
 	global.text_enUS = ds_map_create();
 	global.text_ptBR = ds_map_create();
-	text_set("room_start", "Pet the cat", "Faça carinho no gato");
+	text_set("room_start", "Pet the cat", "Faça carinho no gato"); // os_get_language() ?
 	text_set("room_menu", "Main Menu", "Menu Principal");
 	text_set("room_story", "Opening", "Abertura");
 	text_set("room_battle", "Battle Together");
@@ -190,7 +190,7 @@ function textdata()
 	text_set($"menu_name_{i}", "migel8022");
 	text_set($"menu_namemsg_{i++}", text_get($"menu_namemsg_{i-(1 + (1 * (os_browser != browser_not_a_browser)))}", "enUS"));
 	text_set($"menu_name_{i}", "Frisk");
-	text_set($"menu_namemsg_{i++}", "WARNING: This name will make the\ngame ridiculously easier.", "AVISO: Esse nome vai fazer o jogo\nridiculamente mais fácil."); // inspired by "UNDERTALE"
+	text_set($"menu_namemsg_{i++}", "WARNING: This name will make the\ngame ridiculously easier.", "AVISO: Esse nome vai fazer o jogo\nridiculamente mais fácil."); // Inspired by "WARNING: This name will make your life hell. Proceed anyway?" from "UNDERTALE" (2015)
 	text_set($"menu_hidehud", "hold [ALT] to hide menu", "segure [ALT] para esconder menu");
 	i = 0;
 	text_set($"unused_achievement_name_{i}", "MINI6");
@@ -205,15 +205,15 @@ function textdata()
 	text_set($"unused_achievement_desc_{i++}", "Spare every monster from the Corridors");
 	text_set($"unused_achievement_name_{i}");
 	text_set($"unused_achievement_desc_{i++}", "Kill Dummy and all monsters in the Corridors before fighting Broken Clock");
-	text_set($"unused_achievement_name_{i}", "Out of Time"); // references "OUTATIME" from "Back to the Future" (1985)
+	text_set($"unused_achievement_name_{i}", "Out of Time"); // References "OUTATIME" from "Back to the Future" (1985)
 	text_set($"unused_achievement_desc_{i++}", "Spare or kill Broken Clock");
-	text_set($"unused_achievement_name_{i}", "Master of Puzzles"); // references "Master of Puppets" by "Metallica"
+	text_set($"unused_achievement_name_{i}", "Master of Puzzles"); // References "Master of Puppets" (1986) by "Metallica"
 	text_set($"unused_achievement_desc_{i++}", "Complete reCAPTCHA's third stage in under 30 seconds");
 	text_set($"unused_achievement_name_{i}");
 	text_set($"unused_achievement_desc_{i++}", "Find and defeat the forgotten creature\nof this world");
 	text_set($"unused_achievement_name_{i}");
 	text_set($"unused_achievement_desc_{i++}", "Kill every monster from Caverns before reaching its exit");
-	text_set($"unused_achievement_name_{i}", "Great Partner"); // references "Right. You are a great partner." from "UNDERTALE"
+	text_set($"unused_achievement_name_{i}", "Great Partner"); // References "Right. You are a great partner." from "UNDERTALE" (2015)
 	text_set($"unused_achievement_desc_{i++}", "Erase a save file");
 	text_set($"key_name_8", "Backspace");
 	text_set($"key_name_9", "Tab");
@@ -264,12 +264,12 @@ function textdata()
 	// room_story (WORK IN PROGRESS, v0.6.0)
 		// Creation (January 21, 2021) >> Transformation (June 10, 2021) >> Invasion (December 7, 2021) >> Carlinhos arrives (December 30, 2022 [12 months, 23 days and 6 hours after December 7, 2021])
 	i = 0;
-	text_set($"event_story_{i++}", "Long ago,^1 a group of&teenagers created a server on Discord."); // inspired by "Long ago, [...]" from "UNDERTALE"
+	text_set($"event_story_{i++}", "Long ago,^1 a group of&teenagers created a server on Discord."); // Inspired by "Long ago, [...]" from "UNDERTALE" (2015)
 	text_set($"event_story_{i++}", "Every month,^1 new members joined the server.");
-	text_set($"event_story_{i++}", "Overnight,^1 they all&!disappeared without&!a trace."); // inspired by "One day, they all disappeared without a trace" from "UNDERTALE"
-	text_set($"event_story_{i++}", "Two years later..."); // inspired by "Many years later" from "UNDERTALE"
+	text_set($"event_story_{i++}", "Overnight,^1 they all&!disappeared without&!a trace."); // Inspired by "One day, they all disappeared without a trace" from "UNDERTALE" (2015)
+	text_set($"event_story_{i++}", "Two years later..."); // Inspired by "Many years later" from "UNDERTALE" (2015)
 	text_set($"unused_event_story_{i++}", "Every month,^1 the&!community grew as new&!members joined the server.\\");
-	text_set($"unused_event_story_{i++}", "Long ago,^1 a group of&!high school students&!made a Discord server."); // inspired by "Long ago, [...]" from "UNDERTALE"
+	text_set($"unused_event_story_{i++}", "Long ago,^1 a group of&!high school students&!made a Discord server."); // Inspired by "Long ago, [...]" from "UNDERTALE" (2015)
 	/*
 	text_set("intro_0", "Long ago,^1 three friends had met each other during class.^2");
 	text_set("intro_1", "After some time,^1 they decided to create a server in Discord.^2");
@@ -327,16 +327,16 @@ function textdata()
 	text_set("battle_won_1", " EXP;D and :U$", " EXP;D e :UR$");
 	text_set("battle_won_2", "^1 &* (Your :YLVL;D increased.)", "^1 &* (Seu :YLVL;D aumentou.)");
 	i = 0;
-	text_set($"battle_flee_{i++}", "* Waddle waddle."); // references "The Duck Song"
-	text_set($"battle_flee_{i++}", "* I'll kill you.", "* Eu vou te matar."); // from "The Office"
-	text_set($"battle_flee_{i++}", "* Happy go to hell.", "* Próspero vá para o inferno."); // from "House M.D."
-	text_set($"battle_flee_{i++}", "* I have places to go.", "* Eu tenho lugares para ir."); // references "I have places to go" from "UNDERTALE"
-	text_set($"battle_flee_{i++}", "* I hope you die in a fire.", "* Quero que você&   morra no fogo."); // references Living Tombstone's "Five Nights at Freddy's 3 Song"
-	text_set($"battle_flee_{i++}", "* I'm too old for this shit.", "* Eu sou velho demais&   pra isso."); // references "Lethal Weapon"
-	text_set($"battle_flee_{i++}", "* I'm not falling&   for that shit.", "* Fugindo..."); // "I'M NOT FALLING FOR THAT SHIT!" from "UNDERTALE" meme
-	text_set($"battle_flee_{i++}", "* Screw you guys,&   I'm going home.", "* Vai se fuder, eu&   vou pra casa."); // references "South Park"
-	text_set($"battle_flee_{i++}", "* I have to return&   some videotapes.", "* Eu preciso devolver&   umas fitas de vídeo."); // references "American Psycho"
-	text_set($"battle_flee_{i++}", "* I'll follow you home&   and kill your dog."); // references "Postal 2"
+	text_set($"battle_flee_{i++}", "* Waddle waddle."); // References "Duck Song" (2009)
+	text_set($"battle_flee_{i++}", "* I'll kill you.", "* Eu vou te matar."); // References "The Office" (2005)
+	text_set($"battle_flee_{i++}", "* Happy go to hell.", "* Próspero vá para o inferno."); // References "House M.D." (2004)
+	text_set($"battle_flee_{i++}", "* I have places to go.", "* Eu tenho lugares para ir."); // References "UNDERTALE" (2015)
+	text_set($"battle_flee_{i++}", "* I hope you die in a fire.", "* Quero que você&   morra no fogo."); // References Living Tombstone's "Five Nights at Freddy's 3 Song"
+	text_set($"battle_flee_{i++}", "* I'm too old for this shit.", "* Eu sou velho demais&   pra isso."); // References "Lethal Weapon"
+	text_set($"battle_flee_{i++}", "* I'm not falling&   for that shit.", "* Fugindo..."); // References "I'M NOT FALLING FOR THAT SHIT!" from an "UNDERTALE" meme
+	text_set($"battle_flee_{i++}", "* Screw you guys,&   I'm going home.", "* Vai se fuder, eu&   vou pra casa."); // References "South Park"
+	text_set($"battle_flee_{i++}", "* I have to return&   some videotapes.", "* Eu preciso devolver&   umas fitas de vídeo."); // References "American Psycho"
+	text_set($"battle_flee_{i++}", "* I'll follow you home&   and kill your dog."); // References "Postal 2"
 	text_set($"battle_flee_{i++}", "* Maybe later.", "* Talvez depois.");
 	text_set($"battle_flee_{i++}", "* Worst regards.", "* Com piores cumprimentos.");
 	text_set($"battle_flee_{i++}", "* Good riddance.", "* Já fui tarde.");
@@ -351,28 +351,28 @@ function textdata()
 	text_set($"battle_flee_{i++}", "* I'll send you a postcard.", "Te mando um cartão postal.");
 	text_set($"battle_flee_{i++}", "* We should grab&   coffee sometime.", "* Vamo tomar um café&   algum dia desses.");
 	text_set($"battle_flee_{i++}", "* Leave a message&   after the tone.", "* Deixe uma mensagem&   após o sinal.");
-	text_set($"battle_flee_geno", "+S3* In my way.", "+S3* Em meu caminho."); // from "UNDERTALE"
-	text_set("battle_nobody", "* (But nobody came.)", "* (Mas ninguém veio.)"); // from "UNDERTALE"
+	text_set($"battle_flee_geno", "+S3* In my way.", "+S3* Em meu caminho."); // From "UNDERTALE" (2015)
+	text_set("battle_nobody", "* (But nobody came.)", "* (Mas ninguém veio.)"); // From "UNDERTALE" (2015)
 	i = 0;
 	text_set($"unused_battle_nobody_{i++}", "* (I did them a favor.)");
 	text_set($"unused_battle_nobody_{i++}", "* (There'll be more.)");
 	text_set($"unused_battle_nobody_{i++}", "* (What's done is done.)");
 	text_set($"unused_battle_nobody_{i++}", "* (They deserved it.)");
 	text_set($"unused_battle_nobody_{i++}", "* (It's not my fault they're weak.)");
-	text_set($"unused_battle_nobody_{i++}", "* (Look at yourself.)"); // from "UNDERTALE"
-	text_set($"unused_battle_nobody_{i++}", "* (Look at what you've done.)"); // from "UNDERTALE"
+	text_set($"unused_battle_nobody_{i++}", "* (Look at yourself.)"); // From "UNDERTALE" (2015)
+	text_set($"unused_battle_nobody_{i++}", "* (Look at what you've done.)"); // From "UNDERTALE" (2015)
 	text_set($"unused_battle_nobody_{i++}", "* (Look at what you've become.)");
-	text_set($"unused_battle_nobody_{i++}", "* (It's all your fault.)"); // from "UNDERTALE"
-	text_set($"unused_battle_nobody_{i++}", "* (What made you wake up?)"); // from "UNDERTALE"
-	text_set($"unused_battle_nobody_{i++}", "* (Somebody is dead because of you.)"); // from "UNDERTALE"
-	text_set($"unused_battle_nobody_{i++}", "* (Kill or be killed.)"); // from "UNDERTALE"
-	text_set($"unused_battle_nobody_{i++}", "* (Do you think even the worst person can change?)"); // from "UNDERTALE"
+	text_set($"unused_battle_nobody_{i++}", "* (It's all your fault.)"); // From "UNDERTALE" (2015)
+	text_set($"unused_battle_nobody_{i++}", "* (What made you wake up?)"); // From "UNDERTALE" (2015)
+	text_set($"unused_battle_nobody_{i++}", "* (Somebody is dead because of you.)"); // from "UNDERTALE" (2015)
+	text_set($"unused_battle_nobody_{i++}", "* (Kill or be killed.)"); // From "UNDERTALE" (2015)
+	text_set($"unused_battle_nobody_{i++}", "* (Do you think even the worst person can change?)"); // From "UNDERTALE" (2015)
 		// TESTGUY's battle
 	text_set("battle_enemy_name_test", "TESTGUY");
     text_set("battle_main_test", "* (Ugh...^1 That TESTGUY again?!)");
 	i = 0;
-	text_set($"battle_main_test_{i++}", "* (You feel TESTGUY crawling on your back.)"); // from "UNDERTALE"
-	text_set($"battle_main_test_{i++}", "* (TESTGUY is just standing there...^1 menacingly.)"); // from "SpongeBob SquarePants"
+	text_set($"battle_main_test_{i++}", "* (You feel TESTGUY crawling on your back.)"); // References "You felt your sins crawling on your back" from "UNDERTALE" (2015)
+	text_set($"battle_main_test_{i++}", "* (TESTGUY is just standing there...^1 menacingly.)"); // References "SpongeBob SquarePants" (1999)
 	text_set($"battle_main_test_{i++}", "* (TESTGUY's grin is shining.)");
 	text_set($"battle_main_test_{i++}", "* (TESTGUY is singing a beautiful song about slavery.)"); // I have NO IDEA of the meaning of this line I wrote in 2023 or whatever. What the fuck is this referencing.
 	text_set($"battle_main_test_{i++}", "* (TESTGUY does something.)^4 &* (Something...^2 testable.)");
@@ -401,9 +401,9 @@ function textdata()
 	z += 2;
 	i = 0;
 	text_set($"battle_main_dummy_{z}_{i++}", "* That was great!", "* Excelente!");
-	text_set($"battle_main_dummy_{z}_{i++}", "* :RATTACKing;D your opponents to death is one route to win :Y[Battle Together];D...", "* :RATACAR;D seus oponentes até a morte é uma rota rumo a vitória..."); // references the Genocide route
+	text_set($"battle_main_dummy_{z}_{i++}", "* :RATTACKing;D your opponents to death is one route to win :Y[Battle Together];D...", "* :RATACAR;D seus oponentes até a morte é uma rota rumo a vitória..."); // References the Genocide Route
 	text_set($"battle_main_dummy_{z}_{i++}", "* ... though not&the only one.", "* ... embora não&seja a única.");
-	text_set($"battle_main_dummy_{z}_{i++}", "* Another method is through friendly conversation.", "* Outro método é através de conversas amigáveis."); // "[...] strike up a friendly conversation" from "UNDERTALE"
+	text_set($"battle_main_dummy_{z}_{i++}", "* Another method is through friendly conversation.", "* Outro método é através de conversas amigáveis."); // Inspired by "[...] strike up a friendly conversation" from "UNDERTALE" (2015)
 	text_set($"battle_main_dummy_{z}_{i++}", "* Within the :U[ACT];D button,^1 you can :Y[Check];D an enemy of your choice.", "* Dentro do botão :U[AGIR];D,^1 você pode :Y[Checar];D um inimigo de sua escolha.");
 	text_set($"battle_main_dummy_{z}_{i++}", "* The :Y[Check];D option provides more details about the chosen enemy.", "* A opção :Y[Checar];D fornece mais informações sobre o inimigo escolhido.");
 	text_set($"battle_main_dummy_{z}_{i++}", "* Simply put,^1 it is easier for it to like you if you know what it likes.", "* Em resumo,^1 fazê-lo gostar de você é fácil ao saber do que ele \\gosta.");
@@ -426,7 +426,7 @@ function textdata()
 	text_set($"battle_main_dummy_{z}_{i++}", "* (:@@MEE6;D wants you&to use :U[ITEM];D.)", "* (:@@MEE6;D quer que&você use :U[ITEM];D.)");
 	z += 2;
 	i = 0;
-	text_set($"battle_main_dummy_{z}_{i++}", "* Splendid!^1 &* Our lesson&is complete.", "* Magnífico!^1 &* Nossa aula&está acabada."); // inspired by "Splendid! I am proud of you, little one." from "UNDERTALE"
+	text_set($"battle_main_dummy_{z}_{i++}", "* Splendid!^1 &* Our lesson&is complete.", "* Magnífico!^1 &* Nossa aula&está acabada."); // Inspired by "Splendid! I am proud of you, little one." from "UNDERTALE" (2025)
 	text_set($"battle_main_dummy_{z}_{i++}", "* Head to the rightmost button :U[MERCY];D and :Y[Spare];D Dummy.", "* Dirija-se ao botão mais à direita :U[POUPAR];D e :Y[Poupe];D Dummy.");
 	text_set($"battle_main_dummy_{z}_{i++}", "* (:@@MEE6;D wants you&to :Y[Spare];D Dummy.)", "* (:@@MEE6;D quer que&você :Y[Poupe];D Dummy.)");
 	text_set("battle_act_dummy_1", "Talk", "Falar");
@@ -434,7 +434,7 @@ function textdata()
 	text_set("battle_act_result_dummy_0_0", "* \"Dummy\" :R[0 ATK;D | :B0 DEF];D^3 &* (A training dummy made&to look like a cat.)", "* \"Dummy\" [:R0 ATK;D | :B0 DEF;D]^3 &* (Um boneco de pano criado para ser parecido com um gato.)");
 	text_set("battle_act_result_dummy_0_1", "* (His body is made out of&cloth and artificial fur.)", "* (O corpo dele é feito de tecido e de pelo artificial.)");
 	text_set("battle_act_result_dummy_0_2", "* (Even though he doesn't have much to say,^1 he's a great listener.)", "* (Ainda que ele não tenha&muito a dizer,^1 ele é um&ótimo ouvinte.)");
-	text_set("battle_act_result_dummy_1_0", "* (You try to talk with Dummy,^1 but you can't think of any&conversation topics...)", "* (Você tenta conversar com Dummy,^1 mas você não consegue pensar em um assunto...)"); // from "UNDERTALE"
+	text_set("battle_act_result_dummy_1_0", "* (You try to talk with Dummy,^1 but you can't think of any&conversation topics...)", "* (Você tenta conversar com Dummy,^1 mas você não consegue pensar em um assunto...)"); // From "UNDERTALE" (2015)
 	text_set("battle_act_result_dummy_1_1_0_0", "* (You have a passing conversation about&", "* (Você tem uma longa conversa&sobre ");
 	text_set("battle_act_result_dummy_1_1_0_1_0", "cats", "gatos");
 	text_set("battle_act_result_dummy_1_1_0_1_1", "dogs", "cachorros");
@@ -446,12 +446,12 @@ function textdata()
 	text_set("battle_act_result_dummy_2_1", "* (Tears flow down&out of his eyes.)", "* (Lágrimas escorrem&de seus olhos.)");
 	i = 0;
 	text_set($"battle_act_result_dummy_2_2_{i++}", "* That was the&wrong option.", "* Essa é a opção errada.");
-	text_set($"battle_act_result_dummy_2_2_{i++}", "* You are an \"interesting\" individual.", "* Você é um indivíduo \"interessante\"."); // inspired by "You are an... 'interesting' child." from "UNDERTALE"
+	text_set($"battle_act_result_dummy_2_2_{i++}", "* You are an \"interesting\" individual.", "* Você é um indivíduo \"interessante\"."); // Inspired by "You are an... 'interesting' child." from "UNDERTALE" (2015)
 	text_set($"battle_act_result_dummy_2_2_{i++}", "* I knew your kind was&excessive,^1 but nothing near this.", "* Eu sabia que sua espécie era excessiva,^1 mas nunca imaginei isso.");
 	text_set($"battle_act_result_dummy_2_2_{i++}", "* Out of curiosity,^1 were you ever dropped on your head as an infant?", "* Por curiosidade,^1 você foi jogado de cabeça&no chão na infância?"); // Inspired by "Is this a genetic thing with you? Is it congenital? Did your mother drop you on your head when you were a baby?" from "Breaking Bad" (2008)
 	text_set($"battle_act_result_dummy_2_2_{i++}", "* ...");
 	i = 0;
-	text_set($"battle_bubble_m6_dummy_0_{i++}", "When you were tortured by that terrible creature, ...", "Quando você foi torturado pela aquela criatura terrível, ..."); // inspired by "What a terrible creature, torturing such a poor, innocent youth" from "UNDERTALE"
+	text_set($"battle_bubble_m6_dummy_0_{i++}", "When you were tortured by that terrible creature, ...", "Quando você foi torturado pela aquela criatura terrível, ..."); // Inspired by "What a terrible creature, torturing such a poor, innocent youth" from "UNDERTALE" (2015)
 	text_set($"battle_bubble_m6_dummy_0_{i++}", "... your only option was to dodge its attacks.", "Sua única opção era desviar de seus ataques.");
 	text_set($"battle_bubble_m6_dummy_0_{i++}", "I will concede you the ;@@Member;D role,^1 which permits you to fight back.", "Vou concedê-lo o cargo ;@@Membro;D,^1 o qual o permite revidar o ataque.");
 	text_set($"battle_bubble_m6_dummy_0_{i++}", "Hold on a moment.", "Aguarde um instante.");
@@ -465,11 +465,11 @@ function textdata()
 	text_set($"battle_main_armsguy_{i++}", "* (Armsguy kisses his own arm and gets slime around his mouth.)", "* (Armsguy beija o próprio braço e fica com slime na boca.)");
 	text_set($"battle_main_armsguy_{i++}", "* (Armsguy finds a wet sock inside his mouth and&throws it away.)", "* (Armsguy encontra uma meia molhada dentro da boca e&joga-a para longe.)");
 	text_set($"battle_main_armsguy_{i++}", "* (Armsguy pulls rotten&meat out of his mouth&and eats it again.)", "* (Armsguy puxa uma carne&podre de dentro da boca&e come-a de novo.)");
-	text_set($"battle_main_armsguy_{i++}", "* (Armsguy is munching&on a dirty needle.)", "* (Armsguy está mastigando&uma seringa suja.)"); // inspired by "Armsguy munches on a dirty needle" by Mawri
+	text_set($"battle_main_armsguy_{i++}", "* (Armsguy is munching&on a dirty needle.)", "* (Armsguy está mastigando&uma seringa suja.)"); // By Mawri
 	text_set($"battle_main_armsguy_{i++}", "* (Armsguy is punching the air in an attempt to intimidate you.)", "* (Armsguy está dando socos no ar na tentativa de te assustar.)");
 	text_set($"battle_main_armsguy_{i++}", "* (Armsguy is calling the other monsters in the room to watch him destroy you.)", "* (Armsguy está chamando os outros monstros no quarto&para vê-lo te destruir.)");
 	text_set("battle_act_armsguy_1", "Take Slime", "Tirar Slime");
-	text_set("battle_act_armsguy_2", "Fake Punch", "Soco Falso"); // "Fake Attack" from "UNDERTALE"
+	text_set("battle_act_armsguy_2", "Fake Punch", "Soco Falso"); // Inspired by "Fake Attack" from "UNDERTALE"
 	i = 0;
 	text_set($"battle_act_result_armsguy_0_{i++}", "* \"Armsguy\" :R[5 ATK ;D| :B4 DEF];D^3 &* (A slime with arms who came&to life inside a trash bag.)", "* \"Armsguy\" :R[5 ATQ ;D| :B4 DEF];D^3 &* (Um slime com braços que nasceu dentro de um saco de lixo.)");
 	text_set($"battle_act_result_armsguy_0_{i++}", "* (He's obsessed with his own arms and can't accept being weaker than you.)", "* (Ele é obcecado pelos próprios braços e não aceita ser mais fraco que você.)");
@@ -491,8 +491,8 @@ function textdata()
 	text_set("battle_bubble_armsguy_8", "+F1Goo Job Bro.", "+F1Man Shou Da Bola.");
 	text_set("battle_bubble_armsguy_9", "+F1Me Believe In Ya.", "+F1Eu Acredirtar Em Vc.");
 	text_set("battle_bubble_armsguy_10", "+F1That How Ya Do It.", "+F1Assim Que Se Fas.");
-	text_set("battle_bubble_armsguy_11", "+F1Make Like Tree And Go Outta Here.", "+F1Picar Mula E Mancar Fora Daqui."); // references "Back to the Future Part II"
-	text_set("battle_bubble_armsguy_12", "+F1Hit Da Road,^1 Jackass.", "+F1Vasar Daqui,^1 Buro."); // "Hit Da Road, Jackass" references "Hit the Road Jack"
+	text_set("battle_bubble_armsguy_11", "+F1Make Like Tree And Go Outta Here.", "+F1Picar Mula E Mancar Fora Daqui."); // References "Back to the Future Part II"
+	text_set("battle_bubble_armsguy_12", "+F1Hit Da Road,^1 Jackass.", "+F1Vasar Daqui,^1 Buro."); // References "Hit the Road Jack"
 	text_set("battle_bubble_armsguy_13", "+F1I Kill Ya.", "+F1Eu Mato Vc.");
 	text_set("battle_bubble_armsguy_clean_0", "+F1Back Off Dumbass!!!!", "+F1Sair Daqui Indiota!");
 	text_set("battle_bubble_armsguy_clean_1", "+F1Take Ya Hands Off Me Arms!!!!", "+F1Tirar Mao Do Eu Brasso!!!!");
@@ -509,7 +509,7 @@ function textdata()
 	text_set($"battle_main_trashguy_{i++}", "* (Trashguy is cleaning themselves with dirty&toilet paper.)", "* (Trashguy está se limpando&com papel higiênico sujo.)");
 	text_set($"battle_main_trashguy_{i++}", "* (Trashguy finds a plastic&bag with vomit inside and&drinks it.)", "* (Trashguy encontra um saco plástico com vômito dentro&e bebe tudo.)");
 	text_set($"battle_main_trashguy_{i++}", "* (Trashguy takes a rotten&egg and throws it at the&nearest wall.)", "* (Trashguy pega um ovo podre e&o joga na parede mais próxima.)");
-	text_set($"unused_battle_main_trashguy_{i++}", "* (Trashguy looks like it's&going to fall over.)", "* (Trashguy parece que vai cair.)"); // inspired by "Dummy looks like it's going to fall over" from "UNDERTALE"
+	text_set($"unused_battle_main_trashguy_{i++}", "* (Trashguy looks like it's&going to fall over.)", "* (Trashguy parece que vai cair.)"); // Inspired by "Dummy looks like it's going to fall over" from "UNDERTALE" (2015)
 	text_set("battle_act_trashguy_1", "Empty", "Esvaziar");
 	text_set("battle_act_trashguy_2", "Kick", "Chutar");
 	text_set("battle_act_result_trashguy_0_0", "* \"Trashguy\" :R[4 ATK ;D| :B7 DEF];D^3 &* (A mysterious creature who lives inside a trash can.)", "* \"Trashguy\" :R[4 ATQ ;D| :B7 DEF];D^3 &* (Uma criatura misteriosa que vive dentro de uma lixeira.)");
@@ -537,7 +537,7 @@ function textdata()
 	text_set($"battle_bubble_trashguy_empty_{i++}", "+F1...why are u being nice to me...?", "+F1...pq vc ta sendo legal comigo...?");
 	i = 0;
 	text_set($"battle_bubble_trashguy_kick_{i++}", "+F1...please,^1 stop...", "+F1...pfv,^1 para...");
-	text_set($"battle_bubble_trashguy_kick_{i++}", "+F1...but why,^1 though...?", "+F1...mas pq...?"); // inspired by "Why, though?" from "Five Nights at Freddy's: Security Breach". I'm slightly embarrassed by this inspiration honestly
+	text_set($"battle_bubble_trashguy_kick_{i++}", "+F1...but why,^1 though...?", "+F1...mas pq...?"); // Inspired by "Why, though?" from "Five Nights at Freddy's: Security Breach". I'm slightly embarrassed by this inspiration honestly
 	text_set($"battle_bubble_trashguy_kick_{i++}", "+F1...what did i do to u...?", "+F1...oq eu te fiz...?");
 		// Flitcher's battle
     text_set("battle_enemy_name_flitcher", "Flitcher");
@@ -545,9 +545,9 @@ function textdata()
 	text_set("battle_main_flitcher_geno", "* (You step in Flitcher's way.)", "* (Eu entro no caminho do Flitcher.)");
 	i = 0;
 	text_set($"battle_main_flitcher_{i++}", "* (Flitcher stares blankly&to north and south.)", "* (Flitcher olha fixamente&para norte e sul.)");
-	text_set($"battle_main_flitcher_{i++}", "* (Flitcher doesn't seem&to know why it's here.)", "* (Flitcher não parece saber&o porquê de estar aqui.)"); // from "UNDERTALE"
+	text_set($"battle_main_flitcher_{i++}", "* (Flitcher doesn't seem&to know why it's here.)", "* (Flitcher não parece saber&o porquê de estar aqui.)"); // Inspired by "UNDERTALE" (2015)
 	text_set($"battle_main_flitcher_{i++}", "* (Flitcher is moving its&tongue back and forth.)", "* (Flitcher está movendo&sua língua para frente&e para trás.)");
-	text_set($"battle_main_flitcher_{i++}", "* (Flitcher doesn't think,^3 therefore it isn't.)", "* (Flitcher não pensa,^3 \\&logo não é.)"); // references "I think, therefore I am"
+	text_set($"battle_main_flitcher_{i++}", "* (Flitcher doesn't think,^3 therefore it isn't.)", "* (Flitcher não pensa,^3 \\&logo não é.)"); // References "I think, therefore I am"
 	text_set($"battle_main_flitcher_{i++}", "* (Flitcher is daydreaming.)", "* (Flitcher está no&mundo da lua.)");
 	text_set($"unused_battle_main_flitcher_{i++}", "* (Flitcher is just there.)");
 	text_set("battle_act_flitcher_1", "Talk", "Falar");
@@ -574,27 +574,27 @@ function textdata()
 	text_set("unused_battle_act_eyecrush_2", "Dance");
 	text_set("unused_battle_act_result_eyecrush_0_0", "* \"Eyecrush\" :R[6 ATK;D | :B0 DEF];D^3 &* (This monster is a big human eye with six red legs._");
 	text_set("unused_battle_act_result_eyecrush_0_1", "* (Their inability to verbally communicate makes difficult&to know their interests.)");
-	text_set("unused_battle_act_result_eyecrush_1_0", "* (You did something mysterious and hypnotized Eyecrush.)"); // "You did something mysterious" from "UNDERTALE"
+	text_set("unused_battle_act_result_eyecrush_1_0", "* (You did something mysterious and hypnotized Eyecrush.)"); // Inspired by "You did something mysterious" from "UNDERTALE" (2015)
 	text_set("unused_battle_act_result_eyecrush_1_1", "* (This effect lasts for two turns.)");
 	text_set("unused_battle_act_result_eyecrush_2_0", "* (You imitate the movements from a korean music video&you watched.)");
-	text_set("unused_battle_act_result_eyecrush_2_1_0", "* (Eyecrush didn't understand what you did,^1 but liked it anyway.)"); // from "UNDERTALE"
+	text_set("unused_battle_act_result_eyecrush_2_1_0", "* (Eyecrush didn't understand what you did,^1 but liked it anyway.)"); // From "UNDERTALE"
 	text_set("unused_battle_act_result_eyecrush_2_1_1", "* (Eyecrush couldn't understand what you did due to the hypnotization.)");
 		// Broken Clock's battle
     text_set("battle_enemy_name_brock", "Broken Clock", "Relógio Quebrado");
 	text_set("battle_main_brock", "* (Broken Clock blocks your way{punctuation})", "* (Relógio Quebrado bloqueia&o seu caminho{punctuation})");
 	i = 0;
-	text_set($"battle_main_brock_{i++}", "* (Broken Clock is flying&around the room.)", "* (Relógio Quebrado está voando&ao redor do quarto.)"); // references "time flies" idiom
+	text_set($"battle_main_brock_{i++}", "* (Broken Clock is flying&around the room.)", "* (Relógio Quebrado está voando&ao redor do quarto.)"); // References "time flies" idiom
 	text_set($"battle_main_brock_{i++}", "* (Broken Clock is bursting&with electricity.)", "* (Relógio Quebrado está pulsando&de eletricidade estática.)");
 	text_set($"battle_main_brock_{i++}", "* (Broken Clock is having&the time of his life.)", "* (Relógio Quebrado está&voando contra o tempo.)"); // "is having the time of his life" references Broken Clock; "voando contra o tempo" references Broken Clock
-	text_set($"battle_main_brock_{i++}", "* (Broken Clock is breaking&laws of time and space.)", "* (Relógio Quebrado está quebrando leis do&espaço e do tempo.)"); // inspired by "They say he shattered across time and space" from "UNDERTALE"
+	text_set($"battle_main_brock_{i++}", "* (Broken Clock is breaking&laws of time and space.)", "* (Relógio Quebrado está quebrando leis do&espaço e do tempo.)"); // Inspired by "They say he shattered across time and space" from "UNDERTALE" (2015)
 	text_set($"battle_main_brock_{i++}", "* (Broken Clock is the proof that time doesn't heal all wounds.)", "* (Relógio Quebrado é a prova de&que o tempo não cura tudo.)"); // "time doesn't heal all wounds" idiom references Broken Clock
 	text_set($"battle_main_brock_{i++}", "* (Broken Clock's movements&are making you dizzy.)", "* (Os movimentos de&Relógio Quebrado estão&deixando você tonto.)");
-	text_set($"battle_main_brock_{i++}", "* (Even Broken Clock is&right twice a day.)", "* (Até Relógio Quebrado está&certo duas vezes ao dia.)"); // references "even a broken clock is right twice a day" idiom
+	text_set($"battle_main_brock_{i++}", "* (Even Broken Clock is&right twice a day.)", "* (Até Relógio Quebrado está&certo duas vezes ao dia.)"); // References "even a broken clock is right twice a day" idiom
 	text_set($"battle_main_brock_{i++}", "* (:@@MEE6;D is insulting&Broken Clock under his&nonexistent breath.)", "* (:@@MEE6;D está insultando Relógio Quebrado e toda a sua família.)");
 	text_set($"battle_main_brock_{i++}", "* (:@@MEE6;D throws leaves at&Broken Clock and misses&every one of them.)", "* (:@@MEE6;D pega folhas do chão e&joga-as em Relógio Quebrado,^3 \\&errando todas.)");
 	text_set($"battle_main_brock_{i++}", "* (You feel your hair being pulled by static eletricity.)", "* (Você sente seu cabelo voando com a eletricidade estática.)");
 	text_set($"battle_main_brock_{i++}", "* (You feel the power of&1.21 gigawatts coursing&through your nervous system.)", "* (Você sente o poder de 1,21 gigawatts percorrendo o seu sistema nervoso.)"); // "1.21 gigawatts" references "Back to the Future" (1985)
-	text_set($"battle_main_brock_{i++}", "* (Reading this doesn't seem&like the best use of time.)", "* (Ler isso não parece ser o melhor uso do seu tempo.)"); // from "UNDERTALE"
+	text_set($"battle_main_brock_{i++}", "* (Reading this doesn't seem&like the best use of time.)", "* (Ler isso não parece ser o melhor uso do seu tempo.)"); // From "UNDERTALE"
 	text_set("battle_act_result_brock_0_0", "* \"Broken Clock\" :R[12 ATK;D | :B0 DEF];D^3 \\&* (A malfunctioning analog clock possessed by a ghost.)", "* \"Relógio Q.\" :R[12 ATQ;D | :B0 DEF];D^3 \\&* (Um relógio analógico quebrado e possuído por um fantasma.)"); // "12" references a 12-hour clock
     text_set("battle_act_result_brock_0_1", "* (Broken by two humans,^1 \\&he pushes people away and&hurts everybody around him.)", "* (Quebrado por dois humanos,^1 ele se afasta dos outros e machuca todos ao seu redor.)");
 	text_set("battle_act_result_brock_0_2", "* (He has nothing to lose&besides his life.)", "* (Ele tem nada a perder&além da própria vida.)");
@@ -603,21 +603,21 @@ function textdata()
 	text_set("battle_act_result_brock_1_1_0", "* (He considers the possibility.)^3 \\&* (Broken Clock's :RATTACK;D down!)", "* (Ele considera&a possibilidade.)^3 \\&* (:RATAQUE;D do Relógio Q. caiu!)");
 	text_set("battle_act_result_brock_1_0_1", "* (You propose handing over your weapon to Broken Clock...)", "* (Você propõe entregar sua&arma a Relógio Quebrado...)");
 	text_set("battle_act_result_brock_1_1_1", "* (He declines it,^3 but likes&that you tried anyway.)^3 &* (Broken Clock's :FSPEED;D down!)", "* (Ele recusa,^3 mas gosta que você tenha tentado mesmo assim.)^3 \\&* (:FVELOCIDADE;D do Relógio caiu!)");
-	text_set("battle_act_brock_2", "Insult", "Insultar"); // inspired by "Insult" and "Threat" from "UNDERTALE"
+	text_set("battle_act_brock_2", "Insult", "Insultar"); // Inspired by "Insult" and "Threat" from "UNDERTALE"
 	i = 0;
 	text_set($"battle_act_result_brock_2_{i++}", "* (You stare Broken Clock right in the eyes and shout...)", "* (Você encara Relógio Quebrado olho nos olho e grita...)"); 
 	text_set($"battle_act_result_brock_2_{i}", "* (... \"You're {insult}\".)", "* (... \"Você é {insult}\".)");
 	z = 0;
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "a stupid&doodoo butt", "um bundão bobão"); // from "UNDERTALE"
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "&the legendary&fartmaster", "o mestre peidorreiro supremo"); // "the legendfrom "UNDERTALE"
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "a filthy&single minder", "um&mão-de-vaca imundo"); // "a filthy single minder" references "UNDERTALE"
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "a goofy goober", "um amendobobo"); // references "Spongebob SquarePants Movie"
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "nothing&but a little chicken", "um&mero franguinho"); // from "Back to the Future Part II"
-	text_set($"battle_act_result_brock_2_{i}_{z++}", "&a seedling&of Satan", "uma&semente do Diabo"); // from "South Park"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "a stupid&doodoo butt", "um bundão bobão"); // References "UNDERTALE"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "&the legendary&fartmaster", "o mestre peidorreiro supremo"); // References "UNDERTALE"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "a filthy&single minder", "um&mão-de-vaca imundo"); // References "UNDERTALE"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "a goofy goober", "um amendobobo"); // References "Spongebob SquarePants Movie"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "nothing&but a little chicken", "um&mero franguinho"); // References "Back to the Future Part II"
+	text_set($"battle_act_result_brock_2_{i}_{z++}", "&a seedling&of Satan", "uma&semente do Diabo"); // References "South Park"
 	text_set($"battle_act_result_brock_2_{i}_{z++}", "a teeny&tiny ding-a-ling", "um pintinho pequenininho");
-	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a dirty brother killer"); // from "UNDERTALE"
-	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a miserable creature"); // from "UNDERTALE"
-	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a fool of a took"); // from "Lord of the Rings"
+	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a dirty brother killer"); // References "UNDERTALE"
+	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a miserable creature"); // References "UNDERTALE"
+	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a fool of a took"); // References "Lord of the Rings"
 	text_set($"unused_battle_act_result_brock_2_{i}_{z++}", "a worthless&cock nugget");
 	i += 1;
 	text_set($"battle_act_result_brock_2_{i}_0", "* (Broken Clock seems to be unsure on how to react...)", "* (Relógio Quebrado não parece&saber como reagir...)");
@@ -625,7 +625,7 @@ function textdata()
 	i += 1;
 	text_set($"battle_act_result_brock_2_{i}_0", "* (Broken Clock's :FSPEED;D&down for two turns!)", "* (:FVELOCIDADE;D do Relógio Quebrado caiu por duas rodadas!)");
 	text_set($"battle_act_result_brock_2_{i}_1", "* (Broken Clock's :FSPEED;D&up for two turns.)", "* (:FVELOCIDADE;D do Relógio Quebrado subiu por duas rodadas.)");
-	text_set("battle_act_brock_3", "Convince", "Convencer"); // from "DELTARUNE"
+	text_set("battle_act_brock_3", "Convince", "Convencer"); // From "DELTARUNE"
 	text_set("battle_act_result_brock_3_0", "* (What will you say?)", "* (O que você vai dizer?)");
 	text_set("battle_act_result_brock_3_1_0_1", "I don't want\nto hurt you", "Eu não quero\nte machucar");
 	text_set("battle_act_result_brock_3_1_0_2", "You're going\nto be okay", "Você vai\nficar bem");
@@ -637,7 +637,7 @@ function textdata()
 	text_set("battle_act_result_brock_3_1_3_2", "I know how you\nare feeling", "Eu sei o que\nvocê está\nsentindo");
 	text_set("battle_act_result_brock_3_1_4_1", "I'm sorry", "Me desculpa");
 	text_set("battle_act_result_brock_3_1_4_2", "You are\noverreacting", "Você tá\nexagerando")
-	text_set("battle_act_result_brock_3_2_0", "* (Wrong choice...?)", "* (Escolha errada...?)"); // from "DELTARUNE"
+	text_set("battle_act_result_brock_3_2_0", "* (Wrong choice...?)", "* (Escolha errada...?)"); // From "DELTARUNE: Chapter 2"
 	text_set("battle_act_result_brock_3_2_1_prefix", "* (Broken Clock seems to be willing to trust you...)^3 &", "* (Relógio Quebrado parece&disposto a confiar em você...)^3 \\&");
 	text_set("battle_act_result_brock_3_2_1", "* (Broken Clock's :YMERCY;D up :U20%;D!)", "* (:YPIEDADE;D do Relógio subiu \\:U20%;D!)");
 	text_set("battle_act_result_brock_convinced", "* (It doesn't matter anymore.)", "* (Não importa mais.)");
@@ -682,15 +682,15 @@ function textdata()
 	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2I'M STOPPIN' MYSELF FROM REGRETTIN' EVER TRUSTIN'YA.", "+F1+S2EU TÔ ME PARANDO DE SE ARREPENDER DE TER CONFIADO&EM VOCÊ.");
 	z += 1;
 	i = 0;
-	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2IT'S NOT MY FAULT IF YOU'RE NOT CONVINCIN'&ENOUGH.", "+F1+S2NÃO É MINHA CULPA SE VOCÊ NÃO É CONVINCENTE O SUFICIENTE."); // hints convincing Broken Clock to win the battle
+	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2IT'S NOT MY FAULT IF YOU'RE NOT CONVINCIN'&ENOUGH.", "+F1+S2NÃO É MINHA CULPA SE VOCÊ NÃO É CONVINCENTE O SUFICIENTE."); // Hints convincing Broken Clock to win the battle
 	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2YOU'RE NOT A BOOK.^1 I CAN'T EXACTLY \"READ\" YOU.", "+F1+S2VOCÊ NÃO É UM LIVRO.^1 EU NÃO CONSIGO \"LER\"	VOCÊ.");
 	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2I HAVE NO OPTION BUT TO JUDGE'YA&BY YOUR COVER.", "+F1+S2MINHA ÚNICA OPÇÃO É JULGAR VOCÊ PELA TUA CAPA.");
 	z += 1;
 	i = 0;
-	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2NOTHING IS GONNA CHANGE IF'YA DO NOTHING!!!!", "+F1+S2NADA VAI MUDAR SE VOCÊ FIZER NADA!!!!"); // hints convincing Broken Clock to win the battle
+	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2NOTHING IS GONNA CHANGE IF'YA DO NOTHING!!!!", "+F1+S2NADA VAI MUDAR SE VOCÊ FIZER NADA!!!!"); // Hints convincing Broken Clock to win the battle
 	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2I HAVE ALL THE&TIME IN THE WORLD,^3 Y'KNOW.", "+F1+S2EU TENHO TODO O TEMPO DO MUNDO,^3 SABE.");
-	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2I CAN STAND HERE AND FIGHT'YA UNTIL THE END OF TIME.", "+F1+S2EU POSSO FICAR AQUI E BATALHAR COM VOCÊ PRA SEMPRE."); // inspired by "even if it means we have to stand here until the end of time" from "UNDERTALE"
-	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2YOUR LIFE IS&IN YOUR OWN&HANDS NOW.", "+F1+S2TUA VIDA TÁ NAS TUAS PRÓPRIAS&MÃOS AGORA."); // references the hands of an analog clock
+	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2I CAN STAND HERE AND FIGHT'YA UNTIL THE END OF TIME.", "+F1+S2EU POSSO FICAR AQUI E BATALHAR COM VOCÊ PRA SEMPRE."); // Inspired by "even if it means we have to stand here until the end of time" from "UNDERTALE"
+	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S2YOUR LIFE IS&IN YOUR OWN&HANDS NOW.", "+F1+S2TUA VIDA TÁ NAS TUAS PRÓPRIAS&MÃOS AGORA."); // References the hands of an analog clock
 	z += 1;
 	i = 0;
 	text_set($"battle_bubble_brock_{z}_{i++}", "+F1+S4...");
@@ -708,13 +708,13 @@ function textdata()
 	i = 0;
 	text_set($"battle_bubble_brock_convince_1_1_{i++}", "+F1+S2HOW DON'T YOU KNOW&WHERE YOU ARE?!?", "+F1+S2COMO TU NÃO SABE ONDE TU TÁ?!?");
 	text_set($"battle_bubble_brock_convince_1_1_{i++}", "+F1+S2YOU WEREN'T INVITED BY ANYONE?!?", "+F1+S2TU NÃO FOI CONVIDADO POR NINGUÉM?!?");
-	text_set($"battle_bubble_brock_convince_1_1_{i++}", "+F1+S2I...^2^1 +D0+F1I didn't&know THAT...", "+F1+S2EU...^2^1 \\&+D0+F1Eu não sabia DISSO..."); // slightly inspired by "You're gonna have to try a little harder than THAT" from "UNDERTALE"
+	text_set($"battle_bubble_brock_convince_1_1_{i++}", "+F1+S2I...^2^1 +D0+F1I didn't&know THAT...", "+F1+S2EU...^2^1 \\&+D0+F1Eu não sabia DISSO..."); // Inspired by "You're gonna have to try a little harder than THAT" from "UNDERTALE"
 	i = 0;
 	text_set($"battle_bubble_brock_convince_1_2_{i++}", "+F1+S2AND HOW WOULD'YA HELP ME,^1 EXACTLY?!?\\", "+F1+S2COMO TU IRIA&ME AJUDAR,^1 EXATAMENTE?!?");
 	text_set($"battle_bubble_brock_convince_1_2_{i++}", "+F1+S2YOU'RE A CHILD,^1 FOR CHRIST'S SAKE.", "+F1+S2TU É UMA CRIANÇA,^1 PELO AMOR DE DEUS.");
 	text_set($"battle_bubble_brock_convince_1_2_{i++}", "+F1+S2I REALLY DOUBT THAT YOU CAN&FIX ME.", "+F1+S2EU DUVIDO QUE TU CONSIGA ME AJUDAR.");
 	i = 0;
-	text_set($"battle_bubble_brock_convince_2_1_{i++}", "+F1+S2OH,^1 BUT YOU WILL.^1 &IT'S JUST&A MATTER&OF TIME.", "+F1+S2AH,^1 MAS TU VAI.^1 \\&É SÓ UMA QUESTÃO DE TEMPO."); // references "be [only/just] a matter of time" idiom
+	text_set($"battle_bubble_brock_convince_2_1_{i++}", "+F1+S2OH,^1 BUT YOU WILL.^1 &IT'S JUST&A MATTER&OF TIME.", "+F1+S2AH,^1 MAS TU VAI.^1 \\&É SÓ UMA QUESTÃO DE TEMPO."); // References "be [only/just] a matter of time" idiom
 	i = 0;
 	text_set($"battle_bubble_brock_convince_2_2_{i++}", "+F1+S2YOU...^2 &+D0+F1You just wanna&go HOME...?", "+F1+S2TU...^2 +D0+F1Tu só quer ir pra casa...?");
 	text_set($"battle_bubble_brock_convince_2_2_{i++}", "+F1Well,^2 THEN...", "+F1Bom,^2 ENTÃO...");
@@ -790,7 +790,7 @@ function textdata()
     text_set("battle_main_rhonhey", "* (Rhonhey is ready to eat you alive.)");
 	text_set("battle_main_rhonhey_0", "* (Rhonhey is drooling.)");
 	text_set("battle_main_rhonhey_1", "* (Rhonhey is getting closer.)");
-	text_set("battle_main_rhonhey_2", "* (Rhonhey's cousin lives in a popular plumbing game about turtles.)"); // references Pokey from "Super Mario Bros."
+	text_set("battle_main_rhonhey_2", "* (Rhonhey's cousin lives in a popular plumbing game about turtles.)"); // References Pokey from "Super Mario Bros."
 	text_set("battle_main_rhonhey_3", "* (Rhonhey accidentally crushes an insect with his body.)");
 	text_set("battle_main_rhonhey_4", "* (You feel the worst smell imaginable coming from Rhonhey's mouth.)");
 	text_set("battle_act_rhonhey_1", "Punch");
@@ -802,7 +802,7 @@ function textdata()
 	text_set("battle_act_result_rhonhey_1_1_1", "* (You've made Rhonhey uncomfortable.)");
 	text_set("battle_act_result_rhonhey_1_1_2", "* (But punching Rhonhey won't make him any more uncomfortable.)");
 	text_set("battle_act_result_rhonhey_2_0", "* (You tell Rhonhey that you're going to rip one of his eyeballs out.)");
-	text_set("battle_act_result_rhonhey_2_1", "* (Rhonhey didn't understand&what you said.)^1 &* (Nothing happened.)"); // from "UNDERTALE"
+	text_set("battle_act_result_rhonhey_2_1", "* (Rhonhey didn't understand&what you said.)^1 &* (Nothing happened.)"); // From "UNDERTALE"
 	text_set("battle_act_result_rhonhey_3_0", "* (You scream at the top of your lungs while throwing rocks at Rhonhey...)");
 	text_set("battle_act_result_rhonhey_3_1_0", "* (Rhonhey is getting miserable around you.)");
 	text_set("battle_act_result_rhonhey_3_1_1", "* (You've made Rhonhey miserable.)");
@@ -811,13 +811,13 @@ function textdata()
 	text_set("battle_enemy_name_mee6", "MEE6");
     z = 0;
 	i = 0;
-	text_set($"battle_bubble_mee6_{z}_{i++}", "Stop with this already!^1 \\&This is not funny!"); // inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
-	text_set($"battle_bubble_mee6_{z}_{i++}", "What a sick joke!"); // inspired by "What a sick joke" from "Better Call Saul"
+	text_set($"battle_bubble_mee6_{z}_{i++}", "Stop with this already!^1 \\&This is not funny!"); // Inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
+	text_set($"battle_bubble_mee6_{z}_{i++}", "What a sick joke!"); // Inspired by Chuck McGill's Chicanery speech from "Better Call Saul"
 	z += 1;
 	i = 0;
 	text_set($"battle_bubble_mee6_{z}_{i++}", "What makes you think this is funny?!");
 	text_set($"battle_bubble_mee6_{z}_{i++}", "This little \"parade\" of yours is only extremely disrespectful!");
-	text_set($"battle_bubble_mee6_{z}_{i++}", "You have a sick sense of humor!"); // inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
+	text_set($"battle_bubble_mee6_{z}_{i++}", "You have a sick sense of humor!"); // Inspired by "This isn't funny! You've got a SICK sense of humor!" from "UNDERTALE"
 	z += 1;
 	i = 0;
 	text_set($"battle_bubble_mee6_{z}_{i++}", "Think rationally!^1 \\&I have done nothing but guide and assist you!");
@@ -838,23 +838,23 @@ function textdata()
 	i = 0;
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is laughing&at his own jokes.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is laughing uncomfortably loud.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is blatantly&staring at your hips.)"); // inspired by "Quit staring at my hips" from "EarthBound (MOTHER 2)"
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is blatantly&staring at your hips.)"); // Inspired by "Quit staring at my hips" from "EarthBound (MOTHER 2)"
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is sharing overly intimate secrets.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is whispering inappropriate compliments.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is chanting&words in an language&you don't recognize.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE sneezes and&doesn't cover his nose.)"); // inspired by "Jerry sneezes without covering its nose" from "UNDERTALE
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE sneezes and&doesn't cover his nose.)"); // Inspired by "Jerry sneezes without covering its nose" from "UNDERTALE
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE spits in his&hands and fixes his hair.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE suddenly proposes going somewhere more private.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE does something explicit and acts like&nothing happened.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE exhales deeply.)^3 &* (The smell of sour&milk fills the air.)") // inspired by "The smell of [...] fills the air" from "UNDERTALE"
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE starts gently&playing with your hair.)^3 &* (You slap his hand away.)"); // references Armsguy's "Take Slime"
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior fills&you with hate and despair.)") // references "[...] fills you with determination" from "UNDERTALE"
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE exhales deeply.)^3 &* (The smell of sour&milk fills the air.)") // Inspired by "The smell of [...] fills the air" from "UNDERTALE"
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE starts gently&playing with your hair.)^3 &* (You slap his hand away.)"); // Inspired by Armsguy's "Take Slime"
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior fills&you with hate and despair.)") // References "[...] fills you with determination" from "UNDERTALE"
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior makes&you question your own moral principles.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior makes&you consider legalizing the&death penalty.)");
 	text_set($"battle_main_troll_{i++}", "* (You feel a shiver run&down your spine.)");
-	text_set($"battle_main_troll_{i++}", "* (You feel TROLLFACE's sins crawling on your back.)"); // references "You felt your sins crawling on your back" from "UNDERTALE"
+	text_set($"battle_main_troll_{i++}", "* (You feel TROLLFACE's sins crawling on your back.)"); // References "You felt your sins crawling on your back" from "UNDERTALE"
 	text_set($"battle_main_troll_{i++}", "* (You feel hands wrap around your waist from behind.)^3 &* (But no one was there.)");
-	text_set("battle_act_result_troll_0_0", "* \"TROLLFACE\" :R[?? ATK;D | :B?? DEF];D^3 &* [...]");
+	text_set("battle_act_result_troll_0_0", "* \"TROLLFACE\" :R[19 ATK;D | :B28 DEF];D^3 &* [...]");
 	text_set($"battle_bubble_troll_0_0", "+S5LAUGH OUT LOUD AND DIE INSIDE");
 		// Toilet's battle (Unused)
 	text_set("battle_enemy_name_toilet", "Toilet");
@@ -866,10 +866,10 @@ function textdata()
 	text_set($"battle_act_result_toilet_0_{i++}", "* (The toilet is too big for you to see what is causing the smell.)");
 	i = 0;
 	text_set($"battle_act_result_toilet_1_{i++}", "* (You flushed the toilet.)^1 &* (Suddenly,^1 the smell stops.)");
-	text_set($"battle_act_result_toilet_1_{i++}", "* (Then,^1 you understand.)"); // inspired by "Now, you understand." from "UNDERTALE" (2015)
+	text_set($"battle_act_result_toilet_1_{i++}", "* (Then,^1 you understand.)"); // Inspired by "Now, you understand" from "UNDERTALE" (2015)
 	text_set($"battle_act_result_toilet_1_{i++}", "* (The toilet^4 is finally^4 free.)");
 	text_set($"battle_act_result_toilet_1_{i++}", "* (It smiles and thanks you.)");
-	text_set($"battle_act_result_toilet_1_{i++}", "* (You feel like a weight has been lifted from your shoulders...)"); // inspired by "A weight has been lifted." from "UNDERTALE" (2015)
+	text_set($"battle_act_result_toilet_1_{i++}", "* (You feel like a weight has been lifted from your shoulders...)"); // Inspired by "A weight has been lifted" from "UNDERTALE" (2015)
 	// room_over
 	text_set("over_0", "Try Again", "Continuar");
 	text_set("over_1", "Give Up", "Desistir");
@@ -917,11 +917,11 @@ function textdata()
 	text_set($"item_use_{i++}", "* (Your :OHP;D was maxed out.)", "* (Seu :OHP;D foi maximizado.)");
 	text_set("item_equip", "* (You equipped", "* (Você equipou");
 	i = 0;
-	text_set($"item_drop_{i++}", "was dumped.)", "foi jogado no lixo.)"); // references Dumpgame itself
-	text_set($"item_drop_{i++}", "was kicked.)", "foi expulso.)"); // references kicking members from a Discord server
-	text_set($"item_drop_{i++}", "was banned.)", "foi banido.)"); // references banning members from a Discord server
-	text_set($"item_drop_{i++}", "was blocked.)", "foi bloqueado.)"); // references blocking users on Discord
-	text_set($"item_drop_{i++}", "was ignored.)", "foi ignorado.)"); // references ignoring users on Discord
+	text_set($"item_drop_{i++}", "was dumped.)", "foi jogado no lixo.)"); // References Dumpgame itself
+	text_set($"item_drop_{i++}", "was kicked.)", "foi expulso.)"); // References kicking members from a Discord server
+	text_set($"item_drop_{i++}", "was banned.)", "foi banido.)"); // References banning members from a Discord server
+	text_set($"item_drop_{i++}", "was blocked.)", "foi bloqueado.)"); // References blocking users on Discord
+	text_set($"item_drop_{i++}", "was ignored.)", "foi ignorado.)"); // References ignoring users on Discord
 	text_set("item_pickup", "* (You got", "* (Você conseguiu");
 	text_set("item_cantpickup", "* (Your :YINVENTORY;D is full...)", "* (Seu :YINVENTÁRIO;D está cheio...)");
 	text_set("item_cantuse", "* (You put :Y{name};D in your mouth and realized you shouldn't eat it...)", "* ()");
@@ -937,7 +937,7 @@ function textdata()
 	text_set("charapause_0", "Resume", "Continuar");
 	text_set("charapause_1", "Main Menu", "Menu Principal");
 	text_set("charapause_2", "Quit Game", "Sair do Jogo");
-	text_set("charapause_warning_title", "Are you sure?\nUnsaved progress\nwill be ERASED.", "Você tem certeza?\nProgresso não salvo\nserá APAGADO."); // inspired by "ERASE" and "DO NOT" from "UNDERTALE"
+	text_set("charapause_warning_title", "Are you sure?\nUnsaved progress\nwill be ERASED.", "Você tem certeza?\nProgresso não salvo\nserá APAGADO."); // Inspired by "ERASE" and "DO NOT" from "UNDERTALE"
 	text_set("charapause_warning_0", "No", "Não");
 	text_set("charapause_warning_1", "Yes", "Sim");
 	text_set("room_lamp_0","* (It's a lamp.)^1 \\&* (An exotic blue fire is lighting up the room...)", "* (É uma lâmpada.)^1 \\&* (Uma luz azul exótica&está iluminando o quarto...)");
@@ -956,8 +956,8 @@ function textdata()
 	text_set($"event_rhonhey_battle_0_{i++}", "* My apologies for not interrupting earlier.", "* Peço perdão por não interropê-lo mais cedo.");
 	text_set($"event_rhonhey_battle_0_{i++}", "* I was not expecting&a :Onew member;D to&join the server!", "* Eu não previa que um :Onovo membro;D se juntaria ao servidor!");
 	text_set($"event_rhonhey_battle_0_{i++}", "* Hmmm...^1 \\&* I assume you did not receive an invite...?", "* Hmmm...^1 \\&* Eu suponho que você não recebeu um convite...?");
-	text_set($"event_rhonhey_battle_0_{i++}", "* You must be so lost&and confused.^1 Come with me to the next room!", "* Você deve estar confuso e perdido.^1 Siga-me para o próximo quarto!"); // inspired by "You must be so lost and confused" from "UNDERTALE"
-	text_set($"event_rhonhey_battle_0_{i++}", "* All of your questions will be answered.", "* Todos os seus questionamentos&serão respondidos."); // inspired by "Bear with me, Marty, all your questions will be answered" from "Back to the Future" (1985)
+	text_set($"event_rhonhey_battle_0_{i++}", "* You must be so lost&and confused.^1 Come with me to the next room!", "* Você deve estar confuso e perdido.^1 Siga-me para o próximo quarto!"); // Inspired by "You must be so lost and confused" from "UNDERTALE"
+	text_set($"event_rhonhey_battle_0_{i++}", "* All of your questions will be answered.", "* Todos os seus questionamentos&serão respondidos."); // Inspired by "Bear with me, Marty, all your questions will be answered" from "Back to the Future" (1985)
 	// room_corridors_2
 	z = 0;
 	i = 0;
@@ -966,12 +966,12 @@ function textdata()
 	text_set($"event_m6_meet_{z}_{i++}", "* ");
 	z += 1;
 	i = 0;
-	text_set($"event_m6_meet_{z}_{i++}", "* My name is :@@MEE6;D.^1 &* I am a robot designed&to guide and assist you!", "* Meu nome é :@@MEE6;D.^1 \\&* Eu sou um robô criado para ajudá-lo e guiá-lo!"); // inspired by "Howdy! I'm FLOWEY. FLOWEY the FLOWER!" from "UNDERTALE"
-	text_set($"event_m6_meet_{z}_{i++}", "* My mission is to prepare you to navigate the server by yourself.", "* Minha missão\\:\\^1 prepará-lo para navegar no servidor por conta própria."); // inspired by "Please remain here. It's dangerous to explore by yourself." from "UNDERTALE" (which is probably inspired by "It's dangerous to go alone! Take this." from "Legend of Zelda")
+	text_set($"event_m6_meet_{z}_{i++}", "* My name is :@@MEE6;D.^1 &* I am a robot designed&to guide and assist you!", "* Meu nome é :@@MEE6;D.^1 \\&* Eu sou um robô criado para ajudá-lo e guiá-lo!"); // Inspired by "Howdy! I'm FLOWEY. FLOWEY the FLOWER!" from "UNDERTALE"
+	text_set($"event_m6_meet_{z}_{i++}", "* My mission is to prepare you to navigate the server by yourself.", "* Minha missão\\:\\^1 prepará-lo para navegar no servidor por conta própria."); // Inspired by "Please remain here. It's dangerous to explore by yourself." from "UNDERTALE" (which is probably inspired by "It's dangerous to go alone! Take this." from "Legend of Zelda")
 	text_set($"event_m6_meet_{z}_{i++}", "* To that end,^1 we must analyze the anatomy behind this world.", "* Desse modo,^1 é necessário analisarmos a anatomia por trás deste mundo.");
 	text_set($"event_m6_meet_{z}_{i++}", "* :UDumpster Friends;D can be divided into three primary regions\\:", "* O :UDumpster Friends;D pode ser dividido em três principais regiões:");
 	text_set($"event_m6_meet_{z}_{i++}", "* The :GCorridors;D,^1 where&:Onew members;D appear and verify their identity...", "* Os :GCorredores;D,^1 onde :Onovos membros;D verificam sua identidade...");
-	text_set($"event_m6_meet_{z}_{i++}", "* The :CCentral City;D,^1 a friendly neighborhood for all members alike...", "* A :CCidade Central;D,^1 uma vizinhança amigável&para toda a família..."); // "friendly heighborhood" inspired by "Spider-Man: Brand New Day"
+	text_set($"event_m6_meet_{z}_{i++}", "* The :CCentral City;D,^1 a friendly neighborhood for all members alike...", "* A :CCidade Central;D,^1 uma vizinhança amigável&para toda a família...");
 	text_set($"event_m6_meet_{z}_{i++}", "* And the :YAdmin Realm;D,^1 restricted to those&who manage the server.", "* E o :YReino Admin;D,^1 restrito àqueles que configuram o servidor.");
 	text_set($"event_m6_meet_{z}_{i++}", "* If you wish to return to your world,^1 you must reach :YAdmin Realm;D.", "* Se você deseja retornar ao seu mundo,^1 dirija-se ao :YReino Admin;D.");
 	text_set($"event_m6_meet_{z}_{i++}", "* There,^3 you will find the only known exit in :UDumpster Friends;D.", "* Lá,^3 você encontrará&a única saída do&:UDumpster Friends;D.");
@@ -986,7 +986,7 @@ function textdata()
 	i = 0;
 	text_set($"event_m6_meet_{z}_{i++}", "* It has been precisely&12 months,^1 23 days,^3 &and 6 hours, ...", "* Faz precisamente 12 meses,^1 23 dias,^3 \\&e 6 horas, ..."); // I was born on December (12th month) 23rd, at 6 a.m.
 	text_set($"event_m6_meet_{z}_{i++}", "* ... since the :YAdmins;D publicly declared the :GCorridors;D as abandoned.", "* ... desde que os :YAdmins;D declararam os :GCorredores;D como abandonados.");
-	text_set($"event_m6_meet_{z}_{i++}", "* Puzzles I am unable to solve prevent me from exiting the :GCorridors;D.", "* Quebra-cabeças que sou incapaz de resolver me impedem de sair."); // Puzzles I cannot solve have blocked me from exiting the :GCorridors;D
+	text_set($"event_m6_meet_{z}_{i++}", "* Puzzles I am unable to solve prevent me from exiting the :GCorridors;D.", "* Quebra-cabeças que sou incapaz de resolver me impedem de sair.");
 	text_set($"event_m6_meet_{z}_{i++}", "* You,^1 however,^1 may be able to solve them!", "* Você,^1 entretanto,^1 talvez consiga resolvê-los!");
 	text_set($"event_m6_meet_{z}_{i++}", "* If I am not mistaken,^1 \\&we could easily reach :CCentral City;D!", "* Se eu estiver certo,^1 em breve estaremos na :CCidade Central;D!"); 
 	text_set($"event_m6_meet_{z}_{i++}", "* My knowledge and your strength together would ease our adventure.", "* Meu conhecimento e sua força juntos tornariam nossa aventura fácil.");
@@ -1002,7 +1002,7 @@ function textdata()
 	text_set($"event_m6_meet_{z}_{i++}", "* Let us initiate&our adventure{punctuation}", "* Vamos dar início&à nossa aventura{punctuation}");
 	text_set($"event_m6_meet_{z}_{i++}", "* (:@@MEE6;D joined your&:VACTIVITY PARTY;D...)", "* (:@@MEE6;D entrou no seu&:VGRUPO DE ATIVIDADE;D...)");
 	i = 0;
-	text_set($"unused_event_theguys_meet_0_{i++}", "* Incoming !!!!!"); // from "Meet the Spy" (2009) by Valve
+	text_set($"unused_event_theguys_meet_0_{i++}", "* Incoming !!!!!"); // Inspired by "Meet the Spy" (2009) by Valve
 	text_set($"unused_event_theguys_meet_0_{i++}", "* Wrap It Up,^1 Shakespear!");
 	i = 0;
 	text_set($"unused_event_theguys_meet_1_{i++}", "* Stop Right There,^1 CowBoy!!!!");
@@ -1014,7 +1014,7 @@ function textdata()
 	text_set($"unused_event_theguys_meet_1_{i++}", "+S1* Dat Blue Head Pain In Da Ass Would Talk For Days!!!!");
 	text_set($"unused_event_theguys_meet_1_{i++}", "+S3* you should thank us for kicking that guys face.");
 	text_set($"unused_event_theguys_meet_1_{i++}", "* Hold Ya Horses!!!^1 &* We Forgo To Introduce We!");
-	text_set($"unused_event_theguys_meet_1_{i++}", "* I Am...^2 Da Guy.^1 &* Da Real Guy."); // "I'm the guy. The real guy." from "Spy Kids 3-D: Game Over"
+	text_set($"unused_event_theguys_meet_1_{i++}", "* I Am...^2 Da Guy.^1 &* Da Real Guy."); // References "I'm the guy. The real guy." from "Spy Kids 3-D: Game Over"
 	text_set($"unused_event_theguys_meet_1_{i++}", "* and im the&other guy.");
 	text_set($"unused_event_theguys_meet_1_{i++}", "* Together,^1 We Are...");
 	i = 0;
@@ -1033,16 +1033,16 @@ function textdata()
 	text_set("room_m6_papers_0", "* (It's a pair of&stapled papers.)", "* (É um par de papéis grampeados.)");
 	text_set("room_m6_papers_1", "* (It's a license agreement&for :@@MEE6;D's services.)", "* (É um contrato de licença&para os serviços do :@@MEE6;D.)");
 	text_set("room_m6_papers_2", "* (You decide not to read.)", "* (Você decide não lê-lo.)");
-	text_set("room_m6_brokenwall_0", "* (There's an ant-sized toy&of :@@MEE6;D inside the crack&of this wall...)", "* (Tem um brinquedo minúsculo&do :@@MEE6;D dentro da rachadura desta parede...)"); // from "UNDERTALE"; references a bug where a tiny MEE6 appeared next to the actual MEE6
-	text_set("room_m6_brokenwall_1", "* (Strangely,^1 the toy depicts :@@MEE6;D as a tall robot.)", "* (Estranhamente,^1 o&brinquedo retrata&:@@MEE6;D como um robô alto.)"); // references MEE6's old design
+	text_set("room_m6_brokenwall_0", "* (There's an ant-sized toy&of :@@MEE6;D inside the crack&of this wall...)", "* (Tem um brinquedo minúsculo&do :@@MEE6;D dentro da rachadura desta parede...)"); // From "UNDERTALE"; References a bug where a tiny MEE6 appeared next to the actual MEE6
+	text_set("room_m6_brokenwall_1", "* (Strangely,^1 the toy depicts :@@MEE6;D as a tall robot.)", "* (Estranhamente,^1 o&brinquedo retrata&:@@MEE6;D como um robô alto.)"); // References MEE6's old design
 	// room_corridors_2
 	i = 0;
 	text_set($"room_stairssign_{i++}", "* \"Hey!\"^3 \\&* \"Thanks for choosing&Dumpster Friends!\"", "* \"Opa!\"^3 \\&* \"Valeu por escolher&o Dumpster Friends!\"");
 	text_set($"room_stairssign_{i++}", "* \"Pretty soon you'll be&at the city,^3 don't worry.\"^1 \\&* \"This shouldn't take long.\"", "* \"Logo logo tu vai tá na cidade,^3 fica tranquilo.\"^1 \\&* \"Isso não é pra demorar.\"");
 	text_set($"room_stairssign_{i++}", "* \"Signed,^1 your local&Dumpster Friend\"", "* \"Assinado,^1 teu&amigão do Dumpster\"");
-	text_set($"unused_room_stairssign_{i++}", "* \"It's kind of a legal thing,^3 you know?\""); // from "Five Nights at Freddy's"
+	text_set($"unused_room_stairssign_{i++}", "* \"It's kind of a legal thing,^3 you know?\""); // References "Five Nights at Freddy's"
 	i = 0;
-	text_set($"room_stairssign_{i++}_geno", "* (Irrelevant.)", "* (Irrelevante.)"); // inspired by "REMAINING TEXT: IRRELEVANT." from "ULTRAKILL"
+	text_set($"room_stairssign_{i++}_geno", "* (Irrelevant.)", "* (Irrelevante.)"); // Inspired by "REMAINING TEXT: IRRELEVANT." from "ULTRAKILL"
 	text_set("room_rulesbook_0", "* (It's a book titled&\"Server Rules\".)", "* (É um livro chamado&\"Regras do Servidor\".)");
 	text_set("room_rulesbook_1", "* (Some pages have been&ripped out and others&are full of drawings.)", "* (Algumas páginas foram arrancadas e outras estão cheias de desenhos.)");
 	text_set("room_rulesbook_2", "* (There's a pen attached to&the pillar with a chain.)", "* (Tem uma caneta presa ao&pilar por uma corrente.)");
@@ -1060,7 +1060,7 @@ function textdata()
 	text_set($"room_rulesbook_5-{i++}", "* (You feel like you've fulfilled your life purpose...)", "* (Você sente que cumpriu o propósito da sua vida...)");
 	text_set($"room_rulesbook_5-{i++}", "* (You feel like the world has become a better place...)", "* (Você sente que o mundo se tornou um lugar melhor...)");
 	text_set($"room_rulesbook_5-{i++}", "* (You feel the smiley faces looking right back at you.)", "* (Você sente as carinhas felizes encarando-o de volta.)");
-	text_set($"room_rulesbook_5-{i++}", "* (You have become the&fastest drawer in the world.)", "* (Você se tornou o desenhista mais rápido do mundo.)"); // inspired by https://www.youtube.com/watch?v=IqzMUn90tMg
+	text_set($"room_rulesbook_5-{i++}", "* (You have become the&fastest drawer in the world.)", "* (Você se tornou o desenhista mais rápido do mundo.)"); // Inspired by "The fastest Reader in the world" (2022)
 	text_set($"room_rulesbook_5-{i++}", "* (You show no signs&of stopping.)", "* (Você não dá sinais&de que vai parar.)");
 	text_set($"room_rulesbook_5-{i++}", "* (:@@MEE6;D is visibly confused&by your persistence.)", "* (:@@MEE6;D está visivelmente confuso pela sua persistência.)");
 	text_set($"room_rulesbook_5-{i++}", "* (:@@MEE6;D is wondering if he should intervene or not.)", "* (:@@MEE6;D está se perguntando se deveria intervir ou não.)");
@@ -1069,7 +1069,7 @@ function textdata()
 	text_set($"room_rulesbook_5-{i++}", "* (:@@MEE6;D has grown tired of&you and put himself in&Sleep mode.)", "* (:@@MEE6;D se cansou de você e se colocou no Modo de Suspensão.)");
 	text_set($"room_rulesbook_5-{i++}", "* (You have successfully given yourself a headache.)", "* (Você conseguiu se dar uma dor de cabeça.)");
 	text_set($"room_rulesbook_5-{i++}", "* (It's a migraine,^3 actually.)", "* (É uma enxaqueca,^3 na verdade.)");
-	text_set($"room_rulesbook_5-{i++}", "* (It might be a tumor.)", "* (Talvez seja um tumor.)"); // references "Kindergarten Cop" (https://www.youtube.com/watch?v=t_FRWUPcR7Y&t=38s)
+	text_set($"room_rulesbook_5-{i++}", "* (It might be a tumor.)", "* (Talvez seja um tumor.)"); // References "Kindergarten Cop"
 	text_set($"room_rulesbook_5-{i++}", "* (Not only your head hurts,^3 &but you can't feel your&hand anymore.)", "* (Não só a sua cabeça dói,^3 \\&mas você não consegue&mais sentir sua mão.)");
 	text_set($"room_rulesbook_5-{i++}", "* (It's getting progressively harder to draw as your hand loses blood flow.)", "* (Está cada vez mais difícil de desenhar à medida que a sua mão perde a circulação.)");
 	text_set($"room_rulesbook_5-{i++}", "* (\"What am I doing?\",^3 you ask yourself.^1 You couldn't think of an answer.)", "* (\"O que eu tô fazendo?\",^3 você se pergunta.^1 Você não consegue pensar numa resposta.)");
@@ -1084,7 +1084,7 @@ function textdata()
 	text_set($"room_rulesbook_5-{i++}", "* (Don't you realize that you're wasting your own time?)", "* (Você não percebe que isso&é uma perda de tempo?)");
 	text_set($"room_rulesbook_5-{i++}", "* (Don't you realize that you like to waste your own time?)", "* (Você não percebe que você gosta de perder tempo?)");
 	text_set($"room_rulesbook_5-{i++}", "* (Don't you realize this was made for those who like to waste their own time?)", "* (Você não percebe que isso foi feito para aqueles que gostam de perder tempo?)");
-	text_set($"room_rulesbook_5-{i++}", "* (Don't you have anything better to do?)", "* (Você não tem nada&melhor para fazer?)"); // "Don't you have anything better to do?" from "UNDERTALE"
+	text_set($"room_rulesbook_5-{i++}", "* (Don't you have anything better to do?)", "* (Você não tem nada&melhor para fazer?)"); // References "Don't you have anything better to do?" from "UNDERTALE"
 	text_set($"room_rulesbook_6", "* (You try to draw another smiley face,^1 but the pen&ran out of ink...)", "* (Você tenta desenhar outra carinha feliz,^1 mas a caneta está sem tinta...)");
 	text_set("room_splitpillar", "* (This pillar seems to have been split in half...)", "* (Este pilar parece ter&sido partido ao meio...)");
 	text_set("room_splitpillar_geno", "* (It's a broken pillar.)", "* (É um pilar quebrado.)");
@@ -1099,13 +1099,13 @@ function textdata()
 	text_set($"event_dummy_battle_0_{i++}", "* You see,^1 in this world,^1 spontaneous generation is real,^1 unfortunately.", "* Veja bem,^1 neste mundo,^1 geração espontânea é real,^1 infelizmente.");
 	text_set($"event_dummy_battle_0_{i++}", "* Aggressive beasts commonly arise from non-living matter.", "* Monstros agressivos comumente surgem de matéria inorgânica.");
 	text_set($"event_dummy_battle_0_{i++}", "* These creatures are wired to submit others to that :VACTIVITY;D.", "* Essas criaturas têm a função de submeter outros a essa :VATIVIDADE;D.");
-	text_set($"event_dummy_battle_0_{i++}", "* Therefore,^1 you must be prepared for this kind of situation.", "* Portanto,^1 é preciso que você esteja preparado para essa situação."); // inspired by "You will need to be prepared for this situation" from "UNDERTALE"
+	text_set($"event_dummy_battle_0_{i++}", "* Therefore,^1 you must be prepared for this kind of situation.", "* Portanto,^1 é preciso que você esteja preparado para essa situação."); // Inspired by "You will need to be prepared for this situation" from "UNDERTALE"
 	text_set($"event_dummy_battle_0_{i++}", "* Approach the training dummy and subject it&to :Y[Battle Together];D.", "* Aproxime-se do boneco de treinamento e submeta-o à :Y[Battle Together];D.");
 	i = 0;
 	text_set($"event_dummy_battle_1_{i++}", "* Excellent work,^3 &:Onew member;D!", "* Excelente trabalho,^3 \\&:Onovo membro;D!");
-	text_set($"event_dummy_battle_1_{i++}", "* It was almost as if you had already played it&somewhere else...!", "* Foi quase como se você já havia jogado esse jogo antes...!"); // references "UNDERTALE"
+	text_set($"event_dummy_battle_1_{i++}", "* It was almost as if you had already played it&somewhere else...!", "* Foi quase como se você já havia jogado esse jogo antes...!"); // References "UNDERTALE"
 	text_set($"event_dummy_battle_1_{i++}", "* Regardless,^1 you are ready to defend yourself in case of danger.", "* Seja como for,^1 você está pronto para se defender.");
-	text_set($"event_dummy_battle_1_{i++}", "* We may now proceed&with our adventure!", "* Nós podemos agora prosseguir com&nossa aventura!"); // inspired by "Let us move to the next room" from "UNDERTALE"
+	text_set($"event_dummy_battle_1_{i++}", "* We may now proceed&with our adventure!", "* Nós podemos agora prosseguir com&nossa aventura!"); // Inspired by "Let us move to the next room" from "UNDERTALE"
 	i = 0;
 	text_set($"event_dummy_battle_2_{i++}", "* You may have taken my \"fight back\" statement too literally.", "* Quando eu disse \"revidar o ataque\",^1 não quis dizer matá-lo,^1 sabe?");
 	text_set($"event_dummy_battle_2_{i++}", "* Nonetheless,^3 you have won :Y[Battle Together];D.^1 \\&* That is what matters.", "* De qualquer forma,^3 \\&você ganhou o jogo.^1 \\&* Isso é o que importa.");
@@ -1148,7 +1148,7 @@ function textdata()
 	text_set($"npc_armsguy1_{z}_{i++}", "* But If Ya Kill,^1 Me Run!", "* Mas Se Vc Matar,^1 Eu Corer!");
 	z += 1;
 	i = 0;
-	text_set($"npc_armsguy1_{z}_{i++}", "* Lemme Tell Ya Sumthin Bro.", "* Deicha Eu Dizer Vc Augo Man."); // inspired by "Let me tell you something, man" from "The Walking Dead"
+	text_set($"npc_armsguy1_{z}_{i++}", "* Lemme Tell Ya Sumthin Bro.", "* Deicha Eu Dizer Vc Augo Man."); // Inspired by "Let me tell you something, man" from "The Walking Dead"
 	text_set($"npc_armsguy1_{z}_{i++}", "* Be Cool With Monsters.^1 \\&* They Hurt Ya Because&They Scared Bro!", "* Ser Legau Co Montros.^1 \\&* Eles Atacam Tu Pq&Eles Tao Medo Man!");
 	text_set($"npc_armsguy1_{z}_{i++}", "* If Ya Don Hurt&Em,^1 Ya Cool.", "* Se Tu Nn Bater Eles,^1 Tu Legau.");
 	z += 2;
@@ -1221,7 +1221,7 @@ function textdata()
 	text_set($"event_m6_bowl_{i++}", "* I apologize if this comes across as rude&or inappropriate, ...", "* Perdoe-me se isso soar rude ou inapropriado, ...");
 	text_set($"event_m6_bowl_{i++}", "* ... but,^2 in my opinion,^2 ~1\\&you should place that candy bowl on your head.", "~1* ... mas você deveria colocar aquela tijela&de doces em sua cabeça.");
 	text_set($"event_m6_bowl_{i++}", "* Trust the process.", "* Vai por mim.");
-	text_set($"event_m6_bowl_{i++}_geno", "* ...^2 Is this a joke?^1 \\&* I was not my intention to \"humiliate\" you.", "* ...^2 Isto foi uma piada?^1 \\&* Não era minha intenção \"humilhá-lo\"."); // inspired by "Is this a joke? Are you braindead? RUN. INTO. THE. BULLETS!!!" from "UNDERTALE"
+	text_set($"event_m6_bowl_{i++}_geno", "* ...^2 Is this a joke?^1 \\&* I was not my intention to \"humiliate\" you.", "* ...^2 Isto foi uma piada?^1 \\&* Não era minha intenção \"humilhá-lo\"."); // Inspired by "Is this a joke? Are you braindead? RUN. INTO. THE. BULLETS!!!" from "UNDERTALE"
 	text_set($"event_m6_bowl_{i++}_geno", "* You are the one who interpreted it incorrectly.", "* É você quem&me interpretou incorretamente.")
     // room_corridors_7
 	i = 0;
@@ -1231,9 +1231,9 @@ function textdata()
 	i = 0;
 	text_set($"room_relaxsign_{i++}_geno", text_get("room_stairssign_0_geno", "enUS"), text_get("room_stairssign_0_geno", "ptBR"));
 	text_set("room_bench_geno_0", "* (It's a bench.)", "* (É um banco.)");
-	text_set("room_benchCardboard_0", "* (It's a conveniently-shaped&cardboard cutout.)", "* (É um recorte de papelão&de formato conveniente.)"); // inspired by "quick, behind that conveniently-shaped lamp" from "UNDERTALE"
+	text_set("room_benchCardboard_0", "* (It's a conveniently-shaped&cardboard cutout.)", "* (É um recorte de papelão&de formato conveniente.)"); // Inspired by "quick, behind that conveniently-shaped lamp" from "UNDERTALE"
 	text_set("room_benchlamp_0", "* (Even a broken lamp needs&to take a break sometime...)", "* (Até uma lâmpada quebrada tem que dar um tempo às vezes...)");
-	text_set("room_benchlamp_0_geno", text_get("room_brokenlamp_geno", "enUS"), text_get("room_brokenlamp_geno", "ptBR"));//"* (It's a broken lamp.)", "* (É uma lâmpada quebrada.)");
+	text_set("room_benchlamp_0_geno", text_get("room_brokenlamp_geno", "enUS"), text_get("room_brokenlamp_geno", "ptBR"));
 	text_set("npc_trashguy_0", "* (It's a normal trash can.)", "* (É uma lata de lixo normal.)");
 	text_set("npc_trashguy_1", "* (Actually,^3 it's a gruesome hungry creature pretending&to be a normal trash can...)", "* (Na verdade,^3 é uma faminta besta feroz fingindo ser&uma lata de lixo normal...)");
 	text_set("npc_trashguy_2", "* (Life really takes some&wild turns sometimes...!)", "* (A vida realmente é&inesperada às vezes...!)");
@@ -1252,7 +1252,7 @@ function textdata()
     */
     i = 0;
 	text_set($"savepoint_1_{i++}", "* (Seeing scientifically impossible trees flood the :GCorridors;D with dead leaves...)", "* (Vendo árvores cientificamente impossíveis inundar os :GCorredores;D com folhas...)");
-	text_set($"savepoint_1_{i++}", "* (You wonder if this is all just one giant fever dream.)", "* (Você se pergunta se isso tudo é apenas um longo pesadelo.)"); // "one giant fever dream" references "DELTARUNE" 
+	text_set($"savepoint_1_{i++}", "* (You wonder if this is all just one giant fever dream.)", "* (Você se pergunta se isso tudo é apenas um longo pesadelo.)"); // References "DELTARUNE" 
 	text_set("room_rat_geno", "* (It's a rat hole.)", "* (É um buraco de rato.)");
 	text_set("npc_armsguy_lost_0_0_0", "* Yo Bro,^3 :@@{name};D.^3 \\&* Ya A New Member Right?", "* Fala Man,^3 :@@{name};D.^3 \\&* Vc Novo Menbro Ne?");
 	text_set("npc_armsguy_lost_0_0_1", "* Me Buddy Is Dumbass!^1 \\&* He Stuck In Capcha 2.^3 &* He Need Help.", "* Eu Amigo E Buro!^1 \\&* Ele Prezo No Capcha 2.");
@@ -1311,7 +1311,7 @@ function textdata()
 	text_set($"room_preclocksign_{i++}", "* \"Hey!\"^1 \\&* \"Don't worry,^3 you're almost there.^3 Just a few rooms away!\"", "* \"Opa!\"^1 \\&* \"Fica tranquilo,^3 tu tá quase lá.^3 Falta só alguns quartos!\"");
 	text_set($"room_preclocksign_{i++}", "* \"Why not speed up a&bit and finish early?\"^1 \\&* \"Think of it like this\\:\\\"", "* \"Porque não agilizar pra terminar mais cedo?\"^1 \\&* \"Pensa assim\\:\\\"");
 	text_set($"room_preclocksign_{i++}", "* \"Brick by brick,^3 you make a bridge.^1 In the blink of an eye,^3 you'll save time!\"", "* \"Tijolo por tijolo,^3 tu monta uma ponte.^1 Se tu for rápido,^3 tu economiza tempo!\"");
-	text_set($"room_preclocksign_{i++}", "* \"Does that make sense?\"^1 \\&* \"Don't mind answering,^3 &I'm just a sign.\"", "* \"Isso faz sentido?\"^1 \\&* \"Não precisa responder,^1 \\&eu sou só uma placa.\""); // inspired by "does that make sense?" from "UNDERTALE"
+	text_set($"room_preclocksign_{i++}", "* \"Does that make sense?\"^1 \\&* \"Don't mind answering,^3 &I'm just a sign.\"", "* \"Isso faz sentido?\"^1 \\&* \"Não precisa responder,^1 \\&eu sou só uma placa.\""); // Inspired by "does that make sense?" from "UNDERTALE"
 	text_set($"room_preclocksign_{i++}", text_get("room_stairssign_2", "enUS"), text_get("room_stairssign_2", "ptBR"));
 	i = 0;
 	text_set($"room_preclocksign_{i++}_geno", text_get("room_stairssign_0_geno", "enUS"), text_get("room_stairssign_0_geno", "ptBR"));
@@ -1332,24 +1332,24 @@ function textdata()
 	var i = 0;
 	text_set($"event_brock_battle_1_{i++}", "+F0+S1* SHUT UP!!!!!!!!!!", "+F0+S1* CALA A BOCAAAAAAAAAA!!!!!!!!!!");
 	i = 0;
-	text_set($"event_brock_battle_2_{i++}", "+F0* So.^2 What was I talkin' about.^1 \\&* ... HMM,^3 RIGHT!!", "+F0* Calma.^2 Do quê que&eu tava falando.^1 \\&* ... AAH,^3 SIM!!"); // inspired by "... NOW, WHERE WERE WE? OH YES." and "HMM? So you're ASKIN' me to move over?" from "UNDERTALE"
+	text_set($"event_brock_battle_2_{i++}", "+F0* So.^2 What was I talkin' about.^1 \\&* ... HMM,^3 RIGHT!!", "+F0* Calma.^2 Do quê que&eu tava falando.^1 \\&* ... AAH,^3 SIM!!"); // Inspired by "... NOW, WHERE WERE WE? OH YES." and "HMM? So you're ASKIN' me to move over?" from "UNDERTALE"
 	text_set($"event_brock_battle_2_{i++}", "+F0+S1* :@@[name];D!!!!!!^1 \\&* DID'YA REALLY THINK I'D JUST LET'YA IGNORE MY EXISTENCE?!?", "+F0+S1* :@@[name];D!!!!!!^1 \\&* TU REAL ACHOU QUE EU IA DEIXAR TU IGNORAR MINHA EXISTÊNCIA?!?");
 	text_set($"event_brock_battle_2_{i++}", "+F0+S1* ABSOLUTELY NO WAY,^1 BUDDY.^3 \\&* NOT AFTER EVERYTHING&YOU HUMANS DID TO ME.", "+F0+S1* NEM A PAU,^1 AMIGÃO.^3 \\&* NÃO DEPOIS DE TUDO QUE VOCÊS HUMANOS FIZERAM COMIGO.");
 	text_set($"event_brock_battle_2_{i++}", "+F0+S1* I'VE BEEN COUNTING DOWN&THE SECONDS UNTIL THIS DAY,^1 RIGHT HERE,^3 FOR MONTHS!!!!!!", "+F0+S1* EU TAVA CONTANDO OS SEGUNDOS ATÉ ESSE DIA,^1 BEM AQUI,^3 POR MESES!!!!!!");
 	text_set($"event_brock_battle_2_{i++}", "+F0+S1* YOU WOULDN'T WANNA RUIN THIS MOMENT FOR ME,^3 WOULD'YA?!?", "+F0+S1* TU NÃO QUER ARRUINAR ESSE MOMENTO PRA MIM,^3 NÉ?!?");
-	text_set($"event_brock_battle_2_{i++}", "+F0+S1* TIME TO DIE,^3 LITTLE BUDDY...!", "+F0+S1* HORA DE MORRER,^3 AMIGUINHO...!"); // "TIME TO DIE" inspired by "Time to die" from "Blade Runner"
+	text_set($"event_brock_battle_2_{i++}", "+F0+S1* TIME TO DIE,^3 LITTLE BUDDY...!", "+F0+S1* HORA DE MORRER,^3 AMIGUINHO...!"); // Inspired by the "tears in rain" monologue from "Blade Runner"
 	i = 0;
 	text_set($"event_brock_battle_3_{i++}", "+F0* You...^2 You SPARED me...?", "+F0* Tu...^2 Tu me POUPOU...?");
-	text_set($"event_brock_battle_3_{i++}", "+F0* Even after EVERYTHING&I've done to HURT'ya?!?", "+F0* Mesmo depois de TUDO que&eu fiz pra te MACHUCAR?!?"); // inspired by "After everything I have done to hurt you..." from "UNDERTALE"
+	text_set($"event_brock_battle_3_{i++}", "+F0* Even after EVERYTHING&I've done to HURT'ya?!?", "+F0* Mesmo depois de TUDO que&eu fiz pra te MACHUCAR?!?"); // Inspired by "After everything I have done to hurt you..." from "UNDERTALE"
 	text_set($"event_brock_battle_3_{i++}", "+F0* :@@[name];D...^2 \\&* You shouldn't say&sorry,^1 Y'KNOW...", "+F0* :@@[name];D...^2 \\&* Tu não precisa pedir desculpas,^1 SABE...");
 	text_set($"event_brock_battle_3_{i++}", "+F0* You REALLY shouldn't.^3^3 \\&* You haven't done&ANYTHING wrong.", "+F0* Tu REALMENTE não precisa.^3^3 \\&* Tu não fez NADA de errado.");
-	text_set($"event_brock_battle_3_{i++}", "+F0* But I have,^1 and&I understand if&you hate me.", "+F0* Mas eu fiz,^1 e eu entendo&se tu me odiar."); // inspired by "I understand if you hate me" from "UNDERTALE"
-	text_set($"event_brock_battle_3_{i++}", "+F0* There's NO excuse&for how I treat'ya.", "+F0* Não tem NENHUMA justificativa pra como eu te tratei."); // inspired by "There's no excuse for what I've done" from "UNDERTALE"
-	text_set($"event_brock_battle_3_{i++}", "+F0* The LEAST I can do&is TRY to make it&up to you.", "+F0* O MÍNIMO que eu posso fazer&é TENTAR te ajudar."); // inspired by "The least I can do is return them" from "UNDERTALE"
+	text_set($"event_brock_battle_3_{i++}", "+F0* But I have,^1 and&I understand if&you hate me.", "+F0* Mas eu fiz,^1 e eu entendo&se tu me odiar."); // Inspired by "I understand if you hate me" from "UNDERTALE"
+	text_set($"event_brock_battle_3_{i++}", "+F0* There's NO excuse&for how I treat'ya.", "+F0* Não tem NENHUMA justificativa pra como eu te tratei."); // Inspired by "There's no excuse for what I've done" from "UNDERTALE"
+	text_set($"event_brock_battle_3_{i++}", "+F0* The LEAST I can do&is TRY to make it&up to you.", "+F0* O MÍNIMO que eu posso fazer&é TENTAR te ajudar."); // Inspired by "The least I can do is return them" from "UNDERTALE"
 	text_set($"event_brock_battle_3_{i++}", "+F0* You wanna LEAVE&the server,^1 RIGHT?^1 \\&* You'll need a hand.", "+F0* Tu quer SAIR do server,^1 NÉ?^1 \\&* Tu vai precisar&de uma mãozinha."); // "You'll need a hand" references the hands of an analog clock
 	text_set($"event_brock_battle_3_{i++}", "+F0* Take this.^1 &* It's PROBABLY better&than what'ya have there.", "+F0* Pega isso.^1 \\&* PROVAVELMENTE é melhor&do que tu tem aí.");
 	text_set($"event_brock_battle_3_{i}_1", "* (You got :YTemporary Pacemaker;D.)", "* (Você conseguiu&:YMarcapasso Temporário;D.)");
-	text_set($"event_brock_battle_3_{i}_0", "+F0* I'll,^1 UH...^2 Leave it in&the brick pile,^1 M'KAY...?", "+F0* Eu vou,^1 É...^2 Deixar lá na pilha de tijolo,^1 TÁ...?"); // inspired by "HMM? So you're ASKIN' me to move over?" from "UNDERTALE"
+	text_set($"event_brock_battle_3_{i}_0", "+F0* I'll,^1 UH...^2 Leave it in&the brick pile,^1 M'KAY...?", "+F0* Eu vou,^1 É...^2 Deixar lá na pilha de tijolo,^1 TÁ...?"); // Inspired by "HMM? So you're ASKIN' me to move over?" from "UNDERTALE"
 	text_set($"event_brock_battle_3_{++i}", "+F0* WELL,^2 I've wasted&enough of your time.", "+F0* BOM,^2 eu já peguei muito&do seu tempo."); // "I've wasted enough of your time" references Broken Clock
 	text_set($"event_brock_battle_3_{++i}", "+F0* Watch'ya back,^1 &little buddy...^1 \\&* ... Sorry for,^1 Y'KNOW...", "+F0* Se cuida,^1 amiguinho...^1 \\&* ... Desculpa por,^1 SABE..."); // "Watch'ya back" references a watch, a wristwatch, Broken Clock
 	i = 0;
@@ -1391,16 +1391,16 @@ function textdata()
 	text_set($"room_trollCell_2_0", "* (It's another prison cell.)^1 \\&* (It also seems empt()");
 	z = 0;
 	i = 0;
-    text_set($"event_troll_{z}_{i++}", "* IMPACT Impact \\&* ABCDEFGHIJKLMNOPQRS abcdefghijklmnopqrs");
-	text_set($"event_troll_{z}_{i++}", "+I1* Are you fucking retarded?^1 \\&* Did you really just punch me?");
-	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 it says here punching is...^1 *checks notes*^1 ... \"abuse\".^1 \\&* Let that sink in.");
-	text_set($"event_troll_{z}_{i++}", "+I1* I didn't grab you with the hand I jerked off,^1 kid.^1 \\&* Unlike you,^3 I have morals.");
-	text_set($"event_troll_{z}_{i++}", "+I1* You're lucky I'm a nice guy.^1 \\&* Do you even know who I am?");
-	text_set($"event_troll_{z}_{i++}", "+I1* I am the most famous man on the internet.^1 \\* And that,^1 that right there,^1 is an understatement.");
-	text_set($"event_troll_{z}_{i++}", "+I1* Ah,^1 of course you had to get offended over minor,^1 inconsequential shit.^1 \\&* Yep,^1 another whiny sissy.^1 *sigh*");
-	text_set($"event_troll_{z}_{i++}", "* ");
-	text_set($"event_troll_{z}_{i++}", "* ");
-	text_set($"event_troll_{z}_{i++}", "* ");
+	text_set($"event_troll_{z}_{i++}", "+I1* ARE.^1^3 YOU.^1^3 FUCKING.^1^3 RETARDED?^1^3 \\&* Did you Really just Punch me?");
+	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 that's Intriguing.^1 \\&* It says Here punching Is...^1^3 *checks notes*^1^3 ... \"ABUSE\"!"); // Inspired by a Twitter thread meme with "Hmm, that's weird. It says right here jokes are supposed to be, *checks notes* 'Funny'."
+	text_set($"event_troll_{z}_{i++}", "+I1* And here It is,^3 Ladies and Gentlemen,^1 World's Biggest retard.^1^3 *slow clap*");
+	text_set($"event_troll_{z}_{i++}", "+I1* I didn't Grab you With the Hand I jerked Off,^1 kid.^1 \\&* Unlike you,^3 I have MORALS."); // Inspired by YandereDev's "I hope he didn’t slap me with the hand that he jerked off with"
+	text_set($"event_troll_{z}_{i++}", "+I1* How I pity Your ignorance.^1 \\&* Your lucky I'm a Nice Guy.^1 \\&* Do you Even know Who I am?");
+	text_set($"event_troll_{z}_{i++}", "+I1* I am the MOST FAMOUS&MAN on the INTERNET!^1 \\&* And that's an \\understatement!"); // References the meme of realistic Trollface saying "Hey! You might know me already, but I’m here to introduce myself as the most famous man on the internet."
+	text_set($"event_troll_{z}_{i++}", "+I1* Not only I'm Very Smart^1^3 (my IQ is over 50)^1^3 but I'm also");
+    text_set($"event_troll_{z}_{i++}", "+I1* Ah,^1 of Course you're&Offended over MINOR,^3 INCONSEQUENTIAL shit."); // Inspired by YandereDev's "People getting offended over minor, inconsequential shit? Yep, another day on the internet."
+	text_set($"event_troll_{z}_{i++}", "+I1* Yep,^1 another&Whiny Sissy.^1 *sigh*^1^3 \\&* Want a Tissue,^1 pussyboy?"); // Inspired by YandereDev's "People getting offended over minor, inconsequential shit? Yep, another day on the internet."
+	text_set($"event_troll_{z}_{i++}", "+I1* Just pull The fucking Lever!");
 	// room_corridors_13
 	z = 0;
 	i = 0;

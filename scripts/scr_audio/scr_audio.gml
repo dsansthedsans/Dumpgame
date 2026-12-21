@@ -157,7 +157,7 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 		if (_asset == mus_hurryLoop_0) || (_asset == mus_hurryLoop_1)
 			_volume *= (1.5 - 0.125);
 		if (_asset == mus_worldCorridors_geno)
-			_volume *= 1.25;
+			_volume *= 1.125;
 		if (_asset == mus_battleTroll)
 			_volume *= 1.25;
 		if (_asset == mus_eventBrock_mad)
@@ -166,6 +166,8 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 1.25;
 		if (_asset == mus_eventBrock_sad)
 			_volume *= 1;
+        if (_asset == mus_eventTroll)
+            _volume *= 0.5;
 	}
 	_volume *= (global.volume[_volume_type] * global.volume[VOLUME_MASTER]);
 	if (_fadein == 1)
@@ -187,6 +189,8 @@ function audio_pitch(_audio, _pitch)
 		case snd_stepWater:
 		case snd_stepKnight:
 		_pitch += (0.05 * choose(-1, 1));
+        if (_asset == snd_stepWater)
+            _pitch -= 0.25;
 		break;
 		case snd_explosionRealistic:
 		case snd_explosionLightning:
@@ -196,14 +200,8 @@ function audio_pitch(_audio, _pitch)
 		break;
 		case snd_writerTroll_0:
 		case snd_writerTroll_1:
-		if (object_index == obj_writer_controller && string_starts_with(text, "event_troll_") == true && real(string_char_at(text, string_length(text))) < 4)
-			_pitch *= 1.25;
-		break;
-	}
-	switch (_asset)
-	{
-		case snd_stepWater:
-		_pitch -= 0.25;
+		//if (object_index == obj_writer_controller && string_starts_with(text, "event_troll_") == true && real(string_char_at(text, string_length(text))) < 4)
+			//_pitch *= 1.25;
 		break;
 	}
 	audio_sound_pitch(_audio, _pitch);

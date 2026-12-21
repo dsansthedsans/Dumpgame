@@ -333,7 +333,7 @@ else
 
 
 // interagir (blocos, mudar de quarto)
-if (global.chara_move == 1 && global.chara_interact == 1)
+if (global.chara_move == 1 && global.chara_interact == 1 && global.chara_facing != SIT)
 {
 	// blocos
 	if (press_enter == 1 && exists(obj_room_transition) == false && pausechange == false)

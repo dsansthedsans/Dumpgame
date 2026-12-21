@@ -21,6 +21,20 @@ if (type == 1)
 	draw_set_alpha(0.6);
 	draw_rectangle(210, 400, room_width, 599, 0);
 }
+if (type == 1.5)
+{
+    draw_set_color(c_black);
+	for (var i = 0; i < room_width; i++)
+	{
+		draw_set_alpha(clamp((0.075 + (0.0075 * i)), 0, 0.75));
+		draw_rectangle((leftX - i), leftY, (leftX - i), (leftY + leftHeight), false);
+        draw_rectangle((40 + i), 260, (40 + i), 299, false);
+	}
+    draw_set_alpha(0.75);
+	draw_rectangle(0, 0, leftX, (leftY - 1), false);
+	draw_rectangle(0, (leftY + leftHeight + 1), leftX, 259, false);
+	draw_rectangle(0, 300, leftX, room_height, false);
+}
 if (type == 2)
 {
 	// draw top and bottom darkness

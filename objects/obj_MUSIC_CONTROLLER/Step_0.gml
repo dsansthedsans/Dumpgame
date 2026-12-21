@@ -91,11 +91,16 @@ if (room != room_battle && exists(obj_battle_quicker) == false && room != room_o
 				music_paused[0] = false;
 			}
 		}
+        // TROLLFACE
+        if (room == room_corridors_11_trollStairs)
+        {
+            music_set(0, ((chara_murder() < 2) ? mus_worldCorridors_echo : mus_worldCorridors_genoEcho), (0.75 * clamp(((obj_chara.x / (room_width / 2)) - 1), 0, 1)),,, (1 - (0.025 * (chara_murder() == 1)) + (0.025 * (chara_murder() == 3))),, 1);
+        }
 		// CAPTCHA 3
 		if (room == room_corridors_14 && chara_murder() < 2)
 		{
 			if (global.flag[50] == 0.25) || (global.flag[50] == 0.75)
-				music_set(0, -1);	
+				music_set(0, -1);
 			if (global.flag[50] == 0.5)
 			{
 				music_set(0, mus_hurryIntro_0, , , , , false);

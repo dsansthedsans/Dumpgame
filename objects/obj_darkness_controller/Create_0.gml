@@ -10,6 +10,14 @@ if (room == room_corridors_1_5)
 	val = 255; // this is used yes ignore error
 	m6_val = 255;
 }
+else if (room == room_corridors_11_trollStairs)
+{
+	depth = -room_height;
+	type = 1.5;
+	leftX = 400;
+	leftY = 40;
+	leftHeight = 99;
+}
 else if (room == unused_room_corridors_16_B)
 {
 	type = 2;
