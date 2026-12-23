@@ -41,7 +41,7 @@ function START_GAME()
     global.indebug = 0;
 	global.inrecording = false;
 	global.debug_hud = false;
-	global.room_order = [room_start, room_menu, room_story, room_battle, room_over, room_corridors_1, room_corridors_1_5, room_corridors_2, room_corridors_3, room_corridors_3_5, room_corridors_4, room_corridors_5, room_corridors_5_A, room_corridors_5_B, room_corridors_6, room_corridors_7, room_corridors_8, room_corridors_9, room_corridors_10, room_corridors_11, room_corridors_11_trollStairs, room_corridors_13, room_corridors_14, room_corridors_17, room_corridors_18, room_cave_1, room_cave_2, room_cave_3, room_cat];
+	global.room_order = [room_start, room_menu, room_story, room_battle, room_over, room_corridors_1, room_corridors_1_5, room_corridors_2, room_corridors_3, room_corridors_3_5, room_corridors_4, room_corridors_5, room_corridors_5_A, room_corridors_5_B, room_corridors_6, room_corridors_7, room_corridors_8, room_corridors_9, room_corridors_10, room_corridors_11, room_corridors_11_trollStairs, room_corridors_11_trollElevator, room_corridors_13, room_corridors_14, room_corridors_17, room_corridors_18, room_cave_1, room_cave_2, room_cave_3, room_cat];
 	for (var i = 0; i < 10; i++)
 		global.notification[i] = 0;
 }
@@ -218,7 +218,9 @@ function start_flags()
 	global.flag[73] = false; // failed CAPTCHA 3
 	global.flag[74] = false; // MEE6 talked to player about taking Candy Bowl
     global.flag[75] = 0; // Carlinhos (genocide) is SMILING FRIENDS
-	for (var i = 76; i <= 99; i++)
+    global.flag[76] = 0; // EVENT TROLLSTAIRS
+    global.flag[77] = false; // TROLLSTAIRS SAW TROLLSMILE
+	for (var i = 78; i <= 99; i++)
 		global.flag[i] = undefined;
 }
 function start_music()
@@ -260,7 +262,11 @@ function start_worlds()
 	global.world_curpopulation[WORLD_CORRIDORS] = 16;
 	global.world_maxpopulation[WORLD_CORRIDORS] = 16;
 	global.world_sparedpopulation[WORLD_CORRIDORS] = 0;
-	#macro WORLD_CAVERNS 1
+    #macro WORLD_SUBCORRIDORS 1
+    global.world_curpopulation[WORLD_SUBCORRIDORS] = 0;
+    global.world_maxpopulation[WORLD_SUBCORRIDORS] = 0;
+    global.world_maxpopulation[WORLD_SUBCORRIDORS] = 0;
+	#macro WORLD_CAVERNS 2
 	global.world_curpopulation[WORLD_CAVERNS] = 8;
 	global.world_maxpopulation[WORLD_CAVERNS] = 8;
 	global.world_sparedpopulation[WORLD_CAVERNS] = 0;
@@ -367,7 +373,7 @@ function CHANGE_GAME()
 		if (global.inrecording == true)
 			global.chara_name = "Carlinhos";
 		load_time = 1;
-		var _rm = room_corridors_13;
+		var _rm = room_corridors_11_trollStairs;
 		if (_rm != -1)
 		{
 			global.savefile_selected = 0;
@@ -390,7 +396,7 @@ function CHANGE_GAME()
 				_lvl = 5;
 			if (_rm == room_corridors_14) || (_rm == room_corridors_13)
 				_lvl = 6;
-			if (_rm == room_corridors_17) || (_rm == room_corridors_18)
+			if (_rm == room_corridors_17) || (_rm == room_corridors_18) || (_rm == room_corridors_11_trollStairs)
 				_lvl = 8;
 			if (_rm == room_cave_1)
 				_lvl = 9;

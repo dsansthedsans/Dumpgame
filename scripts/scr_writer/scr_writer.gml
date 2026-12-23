@@ -910,11 +910,25 @@ function TEXT()
                     msg_format[0] = "textbox_bottom";
                 break;
                 case 1:
-                    msg_face[0] = spr_dialogface_m6_neutralTense;
-                    msg_face[1] = spr_dialogface_m6_neutral;
-                    msg_face[3] = spr_dialogface_m6_neutralTense;
-                    msg_face[4] = spr_dialogface_m6_neutral;
+                    var i = 0;
+                    msg_face[i] = spr_dialogface_m6_angry;
+                    msg_sound[i] = snd_writerMee6_angry;
+                    i += 3;
+                    msg_face[i] = spr_dialogface_m6_sadTense;
+                    msg_sound[i] = snd_writerMee6_tense;
+                    i += 2;
+                    msg_face[i] = spr_dialogface_m6_sad;
+                    i += 1;
+                    msg_face[i] = spr_dialogface_m6_sadTense;
+                    i += 3;
+                    msg_face[i] = spr_dialogface_m6_sad;
+                    /*
+                    msg_face[0] = spr_dialogface_m6_sadTense;
+                    msg_face[1] = spr_dialogface_m6_sad;
+                    msg_face[3] = spr_dialogface_m6_sadTense;
+                    msg_face[4] = spr_dialogface_m6_sad;
                     msg_sound[0] = snd_writerMee6_tense;
+                    */
                     msg_format[0] = "textbox_bottom";
                 break;
 				case 2:

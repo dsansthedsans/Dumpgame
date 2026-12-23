@@ -2,6 +2,11 @@
 
 if (text_length <= (string_length(msg[page]) - 1))
 {
+    if (inpause == true)
+    {
+        inpause = false;
+        //face_index = 1;
+    }
 	text_length += 1;
 	var _playsnd = 1;
 	var _length = 1;
@@ -47,6 +52,8 @@ if (text_length <= (string_length(msg[page]) - 1))
 			text_length += 2;
 			_playsnd = false;
 			_length += 1;
+            inpause = true;
+            face_index = 0;
 		}
 		// Colors, Effects, Face change
 		else if ((_char == ":" || _char == ";" || _char == "+" || _char == "~") && _charNext != "\\")
@@ -73,7 +80,7 @@ if (text_length <= (string_length(msg[page]) - 1))
 			var _snd_pitch = 1;
 			if (_snd != snd_writer_0 && _snd != snd_writer_1)
 				_snd_pitch += random_range(-0.05, 0.05);
-			audio_play(_snd, 0, VOLUME_SOUND, , , , _snd_pitch);
+            audio_play(_snd, 0, VOLUME_SOUND, , , , _snd_pitch);
 		}
 		playsnd = !playsnd;
 	}

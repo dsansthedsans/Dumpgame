@@ -201,6 +201,8 @@ function room_interact()
     {
         if (x == 55)
             text = "room_brokenlamp_geno";
+        if (x == 60 && y == 160)
+            text = "room_rockpile_0";
     }
 	if (room == room_corridors_13)
 	{
@@ -320,7 +322,7 @@ function room_interact()
 	if (room == room_cave_1)
 	{
 		if ( x == 185 && y == 70)
-		text = "room_rockpile_0";
+		  text = "room_rockpile_0";
 		if (x == 120 && y == 130)
 			text = "room_leafbed";
 	}
@@ -623,8 +625,13 @@ function room_solid()
             x -= 2;
             sprite_index = spr_overworld_lamp;
             image_index = 4;
-            image_blend = make_colour_hsv(0, 0, 255 * 0.25);
         }
+        if (x == 20 && y == 200)
+        {
+            sprite_index = spr_overworld_brokenfloor;
+            image_index = 1;
+        }
+        image_blend = make_colour_hsv(0, 0, 255 * 0.25);
     }
 	if (room == room_corridors_13)
 	{

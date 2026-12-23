@@ -31,7 +31,7 @@ if (msg_format[page] == "textbox" || msg_format[page] == "textbox_bottom" || msg
 	// draw face
 	if (msg_face[page] > -1)
 	{
-		face_index += 0.1 * msg_faceTalk[page] * global.visualeff;
+		face_index += 0.1 * msg_faceTalk[page] * global.visualeff * (inpause == false);
 		draw_sprite_ext(msg_face[page], face_index, (_bonusx + 27), (_bonusy + textbox_y + 14), 1, 1, 0, c_white, alpha);
 	}
 	
@@ -106,7 +106,7 @@ if (msg_format[page] == "textbox" || msg_format[page] == "textbox_bottom" || msg
 {
 	if (msg_talker[page] > -1)
 	{
-		if (writing == 1)
+		if (writing == 1 && inpause == false)
 			msg_talker[page].image_speed = 0.2 * global.visualeff;
 		else
 		{
@@ -340,9 +340,11 @@ for (var c = 1; c < (text_length + 1); c++)
 			msg_face[page] = spr_dialogface_m6_angry;
 			_candraw = false;
 		}
-		if (string_char_at(msg[page], (c + 1)) == "3")
+		if (string_char_at(msg[page], (c + 1)) == "3") || (string_char_at(msg[page], (c + 1)) == "4")
 		{
 			msg_face[page] = spr_dialogface_m6_neutral;
+            if (string_char_at(msg[page], (c + 1)) == "4")
+                msg_sound[page] = snd_writerMee6_tense;
 			_candraw = false;
 		}
 	}
@@ -437,6 +439,8 @@ for (var c = 1; c < (text_length + 1); c++)
 			if (irandom_range(1, _range) == 1)
 			{
 				var _amt = 1;
+                if (room != room_battle)
+                    _amt /= 2;
 				shake_x[c] = choose(-_amt, _amt);
 				shake_y[c] = choose(-_amt, _amt);
 			}

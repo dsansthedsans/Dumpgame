@@ -23,7 +23,8 @@ if (type == 1)
 }
 if (type == 1.5)
 {
-    draw_sprite_ext(spr_overworld_signStop, 0, 60, 280, 1, 1, 90, global.c_gray, 0.75);
+    // Smile
+    draw_sprite_ext(spr_overworld_trollSmile, 0, 240, trollSmile_y, 1, 1, 0, c_white, (trollSmile_alpha * 0.75));
     // Top darkness
     draw_sprite_stretched_ext(spr_singlepixel, 0, 0, 0, room_width, leftY, c_black, 0.75);
     // Entrance static darkness

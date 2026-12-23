@@ -15,11 +15,14 @@ else if (room == room_corridors_11_trollStairs)
 	type = 1.5;
     chara_color = 0;
     m6_color = 0;
-    // right shadow (i'm stupid)
+    // smiles
+    trollSmile_y = 470;
+    trollSmile_alpha = (1 * (global.flag[77] == false));
+    // right darkness (i'm stupid)
 	leftX = room_width;
 	leftY = 40;
 	leftHeight = 100;
-    // left shadow (i'm stupid)
+    // left darkness (i'm stupid)
     rightX = 40;
     rightY = 255;
     rightHeight = 0;

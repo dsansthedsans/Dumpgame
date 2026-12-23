@@ -311,6 +311,8 @@ function chara_room()
 function chara_world()
 {
 	var _world = WORLD_CORRIDORS;
+    if (room == room_subcorridors_1)
+        _world = WORLD_SUBCORRIDORS;
 	if (array_get_index(global.room_order, room) >= array_get_index(global.room_order, room_cave_1) && array_get_index(global.room_order, room) <= array_get_index(global.room_order, room_cave_3))
 		_world = WORLD_CAVERNS;
 	return _world;
@@ -321,6 +323,9 @@ function chara_world_name(_world)
 	{
 		case WORLD_CORRIDORS:
 		return text_get("world_corridors");
+		break;
+        case WORLD_SUBCORRIDORS:
+		return text_get("world_subcorridors");
 		break;
 		case WORLD_CAVERNS:
 		return text_get("world_cave");

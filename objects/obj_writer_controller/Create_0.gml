@@ -67,6 +67,7 @@ msg_talker[0] = -2;
 msg_format[0] = "textbox";
 msg_autoskip[0] = 0;
 
+inpause = false;
 playsnd = 1;
 filesaved = 0;
 

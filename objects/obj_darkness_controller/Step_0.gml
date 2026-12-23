@@ -20,6 +20,18 @@ if (type == 1)
 }
 if (type == 1.5)
 {
+    // Smile
+    if ((obj_GAME_CONTROLLER.cam_y + 240) >= trollSmile_y && trollSmile_alpha > 0)
+    {
+        if (global.flag[77] == false)
+        {
+            global.flag[77] = true;
+            audio_play(snd_creepyPedronstro, false, VOLUME_SOUND, 0.5, , , 1);
+        }
+        trollSmile_y += 0.5;
+        trollSmile_alpha -= 0.05;
+    }
+    // Entrance and exit darknesses
     for (var i = 0; i < (1 + (global.flag[2] == 1 && global.party[0] != -1 && exists(global.party[0]) == true)); i++)
 	{
         var _object = chara;
@@ -37,6 +49,7 @@ if (type == 1.5)
         variable_instance_set(id, _variable, lerp(variable_instance_get(id, _variable), clamp(_colorTarget, 0, 1), 0.35));
         _object.image_blend = make_color_hsv(0, 0, (255 * (1 - (0.75 * variable_instance_get(id, _variable)))));
     }
+    // Exit darkness
     if (rightStage == 1)
     {
         audio_play(snd_doorAutoOpen, false, VOLUME_SOUND);
@@ -44,10 +57,10 @@ if (type == 1.5)
     }
     if (rightStage == 2)
     {
-        rightHeight += 1.375;
+        rightHeight += 2;
         if (rightHeight >= rightHeightMax)
         {
-            audio_play(snd_impactShut, false, VOLUME_SOUND);
+            audio_play(snd_impactShutHeavy, false, VOLUME_SOUND);
             shakescreen(2, 2); 
             rightHeight = rightHeightMax;
             rightStage += 1;

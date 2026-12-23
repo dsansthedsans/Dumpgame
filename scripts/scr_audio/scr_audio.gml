@@ -32,8 +32,13 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.35;
             if (_asset == snd_writerMee6_tense)
                 _volume *= 1.25;
-			if (object_index == obj_writer_controller && msg_face[page] == -1)
-				_volume /= 2;
+			if (object_index == obj_writer_controller)
+            {
+                if (text == "event_trollStairs_1")
+                    _volume /= 2;
+                if (text == "event_trollStairs_2")
+                    _volume /= 4;
+            }
 		}
 		if (_asset == snd_stingSurprise)
 			_volume *= 0.5 + (0.25 / 2);
@@ -133,8 +138,10 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.5;
 		if (_asset == snd_writer_0)
 			_volume *= 0.875;
-        if (_asset == snd_impactShut)
+        if (_asset == snd_impactShutHeavy)
             _volume *= 0.5;
+        if (_asset == snd_doorAutoOpen)
+            _volume *= 0.75;
 	}
 	if (_volume_type == VOLUME_MUSIC)
 	{

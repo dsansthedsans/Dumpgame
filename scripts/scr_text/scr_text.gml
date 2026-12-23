@@ -59,6 +59,10 @@ function textdata()
 	text_set("room_corridors_9", "reCAPTCHA: Stage 2/3", "reCAPTCHA: Fase 2/3");
 	text_set("room_corridors_10", text_get("room_corridors_9", "enUS"), text_get("room_corridors_9", "ptBR"));
 	text_set("room_corridors_11", "Split Corridor", "Corredor Partido"); // "Split" references Broken Clock's death animation
+	text_set("room_corridors_11_trollStairs", "Creepy Staircase", "Degraus Esquisitos");
+	text_set("room_corridors_11_trollElevator", "Creepy Elevator", "Elevador Esquisito");
+    text_set("room_subcorridors_1", "???", "");
+    text_set("room_subcorridors_2", "Lunatic Asylum", "");
 	text_set("room_corridors_13", "Bricked Bridge", "Ponte de Tijolos"); // "Bricked" references Broken Clock and room_corridors_11's sign; "Bridge" references room_corridors_11's sign
 	text_set("room_corridors_14", "reCAPTCHA: Stage 3/3", "reCAPTCHA: Fase 3/3");
 	text_set("room_corridors_17", "Exit", "Saída");
@@ -876,7 +880,8 @@ function textdata()
 	text_set("over_1", "Give Up", "Desistir");
 	text_set("over_skip", "press [{key0}] or [{key1}] to skip", "aperte [{key0}] ou [{key1}] para pular");
 	// room_corridors_1
-	text_set("world_corridors", "Corridors", "Corredores");
+    text_set("world_corridors", "Corridors", "Corredores");
+    text_set("world_subcorridors", "Sub-Corridors", "Sub-Corredores");
 	text_set("world_cave", "Caverns", "Cavernas");
 	text_set("chapter_main", "Chapter", "Capítulo");
 	i = 0;
@@ -1375,17 +1380,28 @@ function textdata()
 	// room_corridors_11_trollStairs
 	z = 0;
 	i = 0;
-	text_set($"event_trollStairs_{z}_{i++}", "* We do not belong here.^1 \\&* This place is unsafe.");
+	text_set($"event_trollStairs_{z}_{i++}", "* We do not belong here.^1 \\&* This is unsafe territory.");
 	text_set($"event_trollStairs_{z}_{i++}", "* We must exit the :GCorridors;D,^3 not go&down rabbit holes.");
-	text_set($"event_trollStairs_{z}_{i++}", "* It would be a crime&to not turn around."); // inspired by "turn around, kid. it'd be a crime." from "Stronger Than You (Sans Parody)"
+	text_set($"event_trollStairs_{z}_{i++}", "* Let us turn around.^1 \\&* Nothing of value&awaits us here.");
+	text_set($"unused_event_trollStairs_{z}_{i++}", "* It would be a crime&not to turn around."); // inspired by "turn around, kid. it'd be a crime." from "Stronger Than You (Sans Parody)"
 	z += 1;
 	i = 0;
-	text_set($"event_trollStairs_{z}_{i++}", "* You do not understand,^1 do you,^1 human?"); // inspired by "Understand, human?" from "UNDERTALE" (2015)
-	text_set($"event_trollStairs_{z}_{i++}", "* A monstrous creature lies imprisoned deep inside this chamber.");
-	text_set($"event_trollStairs_{z}_{i++}", "* His inexcusable,^3 \\&despicable actions&have led to his demise.");
-	text_set($"event_trollStairs_{z}_{i++}", "* If you proceed along the path you are on now, ..."); // Inspired by "if you keep going the way you are now... you're gonna have a bad time." from "UNDERTALE" (2015)
-	text_set($"event_trollStairs_{z}_{i++}", "* ... he will&traumatize&you forever.");
-	z += 1;
+    text_set($"event_trollStairs_{z}_{i++}", "* +S3Are you incapable&of listening to a&word I say?!?");
+    text_set($"event_trollStairs_{z}_{i++}", "* +S3Nothing of value&awaits us here!!!^1 \\&* Nothing!!!!");
+    text_set($"event_trollStairs_{z}_{i++}", "* +S3Quit acting like a pretentious bastard&and let us...^4 ~4Uh..."); // "pretentious bastard" inspired by "Liar Liar" (1997)
+    text_set($"event_trollStairs_{z}_{i++}", "* ...");
+    text_set($"event_trollStairs_{z}_{i++}", "* I apologize.^1 \\&* I cannot behave&in such a manner.");
+    text_set($"event_trollStairs_{z}_{i++}", "* May I explain myself?");
+    text_set($"event_trollStairs_{z}_{i++}", "* A monstrous creature lies imprisoned deep inside this chamber.");
+	text_set($"event_trollStairs_{z}_{i++}", "* His inexcusable, \\&despicable decisions&led him to this place.");
+    text_set($"event_trollStairs_{z}_{i++}", "* If you proceed along the path you are on now, ..."); // Inspired by "if you keep going the way you are now... you're gonna have a bad time." from "UNDERTALE" (2015)
+    text_set($"event_trollStairs_{z}_{i++}", "* ... you will meet him.");
+    text_set($"event_trollStairs_{z}_{i++}", "* And he will&traumatize&you,^1 too."); // Inspired by "You should be smiling, too." from "UNDERTALE" (2015)
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us leave this&behind and forget&about him.");
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us not jeopardize our mission for the&sake of curiosity.");
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us proceed toward the exit of :GCorridors;D.");
+    text_set($"event_trollStairs_{z}_{i++}", "* I am begging you.");
+    z += 1;
 	i = 0;
 	text_set($"event_trollStairs_{z}_{i++}", "* ... I refuse to feed your insanity,^3 :@@{name};D...!");
 	text_set($"event_trollStairs_{z}_{i++}", "* ... You are&entirely on&your own...!");
@@ -1449,7 +1465,7 @@ function textdata()
 	text_set($"event_m6_postcaptcha3_{i}_0", "* Frankly,^1 :Onew member;D,^1 \\&you surpassed my expectations{punctuation}", "* Francamente,^1 :Onovo membro;D,^1 você ultrapassou minhas expectativas{punctuation}"); // inspired by "Frankly, my dear, I don't give a damn" from "Gone with the Wind"
 	text_set($"event_m6_postcaptcha3_{i}_1", "* As I had foreseen,^1 you were unable to succeed at first.", "* Como eu havia previsto,^1 você não foi capaz de solucioná-los \\facilmente.");
 	text_set($"event_m6_postcaptcha3_{++i}", "* Regardless,^1 we overcame our primary obstacle\\: ^1 impossible quizzes.", "* Seja como for,^1 superamos nosso principal desafio\\:\\^1 \\&quebra-cabeças."); // inspired by "The Impossible Quiz"
-	text_set($"event_m6_postcaptcha3_{++i}", "* All there is left to do is walk towards the&exit of :GCorridors;D{punctuation}", "* Tudo que nos resta é alcançarmos a saída&dos :GCorredores;D{punctuation}");
+	text_set($"event_m6_postcaptcha3_{++i}", "* All that is left to do is walk toward the&exit of :GCorridors;D{punctuation}", "* Tudo que nos resta é alcançarmos a saída&dos :GCorredores;D{punctuation}");
 	text_set("room_captcha_endsign_3_0", "* \"Thank you for completing stage three of reCAPTCHA's verification.\"", "* \"Obrigado por concluir a terceira fase da verificação de segurança do reCAPTCHA.\"");
 	text_set("room_captcha_endsign_3_1", "* \"You are now free to&access the server.\"", "* \"Você agora está livre&para acessar o servidor.\"");
 	// room_corridors_17
