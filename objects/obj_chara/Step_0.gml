@@ -285,7 +285,7 @@ if (global.chara_move == 1)
 		image_speed = curimgspeed;
 		if (moving == 0)
 			image_index = 1;
-		if (afktime >= afkmaxtime && global.chara_facing == SIT && chara_murder() < 1)
+		if (afktime >= afkmaxtime && global.chara_facing == SIT)
 		{
 			xscale = 0.75;
 			yscale = 0.5;

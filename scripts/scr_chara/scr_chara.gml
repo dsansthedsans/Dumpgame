@@ -219,6 +219,8 @@ function chara_room()
 		}
         if (room == room_corridors_11)
             rm = room_corridors_13;
+        if (room == room_corridors_11_trollStairs)
+            global.flag[2] = false;
 		if (room == room_corridors_14)
 		{
 			xx = 480;
@@ -271,6 +273,8 @@ function chara_room()
 			xx = 820;
 			yy = 140;
 		}
+        if (room == room_corridors_11_trollStairs)
+            global.flag[2] = true;
 		if (room == room_corridors_13)
 		{
 			xx = 980;
@@ -395,6 +399,10 @@ function chara_stepping()
         if (room != room_corridors_11_trollStairs)
             stepplay = 1;
     }
+}
+function chara_sitting()
+{
+    return (chara_murder() < 1 && room != room_corridors_1_5 && room != room_corridors_11_trollStairs && room != room_corridors_11_trollElevator && chara_world() != WORLD_SUBCORRIDORS && room != room_corridors_18)
 }
 function chara_damage()
 {

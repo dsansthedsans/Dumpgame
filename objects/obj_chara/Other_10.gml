@@ -16,7 +16,7 @@ if (global.CHARAFRISK_ENABLED == true && string_upper(global.chara_name) == "FRI
 	sprite[SIT]		= spr_charaFrisk_sit;
 }
 
-if (afktime >= afkmaxtime && chara_murder() < 1 && room != room_corridors_1_5 && room != room_corridors_11_trollStairs && room != room_corridors_18)
+if (afktime >= afkmaxtime && chara_sitting() == true)
 {
 	if (global.chara_facing != SIT)
 	{

@@ -30,15 +30,17 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 		if (_asset == snd_writerMee6) || (_asset == snd_writerMee6_tense) || (_asset == snd_writerMee6_angry)
 		{
 			_volume *= 0.35;
-            if (_asset == snd_writerMee6_tense)
-                _volume *= 1.25;
-			if (object_index == obj_writer_controller)
-            {
-                if (text == "event_trollStairs_1")
-                    _volume /= 2;
-                if (text == "event_trollStairs_2")
-                    _volume /= 4;
-            }
+            if (_asset == snd_writerMee6_angry)
+                _volume *= 0.75;
+            //if (_asset == snd_writerMee6_tense)
+                //_volume *= 1.25;
+			//if (object_index == obj_writer_controller)
+            //{
+                //if (text == "event_trollStairs_1")
+                    //_volume /= 2;
+                //if (text == "event_trollStairs_2")
+                    //_volume /= 4;
+            //}
 		}
 		if (_asset == snd_stingSurprise)
 			_volume *= 0.5 + (0.25 / 2);
@@ -134,13 +136,13 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 			_volume *= 0.25;
 		if (_asset == snd_writerTrashguy)
 			_volume *= 0.875;
-		if (_asset == snd_jingleFuture_0) || (_asset == snd_jingleFuture_1)
+		if (_asset == snd_jingleFuture_0) || (_asset == snd_jingleFuture_1) || (_asset == snd_jingleFuture_2)
 			_volume *= 0.5;
 		if (_asset == snd_writer_0)
 			_volume *= 0.875;
         if (_asset == snd_impactShutHeavy)
-            _volume *= 0.5;
-        if (_asset == snd_doorAutoOpen)
+            _volume *= 0.75;
+        if (_asset == snd_ambienceElevator)
             _volume *= 0.75;
 	}
 	if (_volume_type == VOLUME_MUSIC)
@@ -180,7 +182,7 @@ function audio_gain(_audio, _volume, _time, _fadein, _volume_type) // OH MYU GOD
 		if (_asset == mus_eventBrock_sad)
 			_volume *= 1;
         if (_asset == mus_eventTroll)
-            _volume *= 0.75;
+            _volume *= 0.875;
 	}
 	_volume *= (global.volume[_volume_type] * global.volume[VOLUME_MASTER]);
 	if (_fadein == 1)

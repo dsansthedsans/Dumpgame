@@ -41,7 +41,7 @@ function START_GAME()
     global.indebug = 0;
 	global.inrecording = false;
 	global.debug_hud = false;
-	global.room_order = [room_start, room_menu, room_story, room_battle, room_over, room_corridors_1, room_corridors_1_5, room_corridors_2, room_corridors_3, room_corridors_3_5, room_corridors_4, room_corridors_5, room_corridors_5_A, room_corridors_5_B, room_corridors_6, room_corridors_7, room_corridors_8, room_corridors_9, room_corridors_10, room_corridors_11, room_corridors_11_trollStairs, room_corridors_11_trollElevator, room_corridors_13, room_corridors_14, room_corridors_17, room_corridors_18, room_cave_1, room_cave_2, room_cave_3, room_cat];
+	global.room_order = [room_start, room_menu, room_story, room_battle, room_over, room_corridors_1, room_corridors_1_5, room_corridors_2, room_corridors_3, room_corridors_3_5, room_corridors_4, room_corridors_5, room_corridors_5_A, room_corridors_5_B, room_corridors_6, room_corridors_7, room_corridors_8, room_corridors_9, room_corridors_10, room_corridors_11, room_corridors_11_trollStairs, room_corridors_11_trollElevator, room_subcorridors_1, room_corridors_13, room_corridors_14, room_corridors_17, room_corridors_18, room_cave_1, room_cave_2, room_cave_3, room_cat];
 	for (var i = 0; i < 10; i++)
 		global.notification[i] = 0;
 }
@@ -220,7 +220,9 @@ function start_flags()
     global.flag[75] = 0; // Carlinhos (genocide) is SMILING FRIENDS
     global.flag[76] = 0; // EVENT TROLLSTAIRS
     global.flag[77] = false; // TROLLSTAIRS SAW TROLLSMILE
-	for (var i = 78; i <= 99; i++)
+    global.flag[78] = 0; // event trollelevator which floor plauyer is on (0 = corridors, 1 = subcorrirors)
+    global.flag[79] = false; // event trollelevator ALREADY USED IT ONCE
+	for (var i = 80; i <= 99; i++)
 		global.flag[i] = undefined;
 }
 function start_music()
@@ -398,6 +400,8 @@ function CHANGE_GAME()
 				_lvl = 6;
 			if (_rm == room_corridors_17) || (_rm == room_corridors_18) || (_rm == room_corridors_11_trollStairs)
 				_lvl = 8;
+            if (_rm == room_corridors_11_trollElevator)
+                _lvl = 8.5;
 			if (_rm == room_cave_1)
 				_lvl = 9;
 			if (_rm == room_cave_2) || (_rm == room_cave_3)
@@ -522,6 +526,11 @@ function CHANGE_GAME()
 					}
 				}
 			}
+            if (_lvl == 8.5)
+            {
+                global.flag[2] = false;
+                global.flag[76] = 3;
+            }
 			if (_lvl >= 9)
 			{
 				global.flag[2] = 0;

@@ -340,13 +340,17 @@ for (var c = 1; c < (text_length + 1); c++)
 			msg_face[page] = spr_dialogface_m6_angry;
 			_candraw = false;
 		}
-		if (string_char_at(msg[page], (c + 1)) == "3") || (string_char_at(msg[page], (c + 1)) == "4")
+		if (string_char_at(msg[page], (c + 1)) == "3")
 		{
 			msg_face[page] = spr_dialogface_m6_neutral;
-            if (string_char_at(msg[page], (c + 1)) == "4")
-                msg_sound[page] = snd_writerMee6_tense;
 			_candraw = false;
 		}
+        if (string_char_at(msg[page], (c + 1)) == "4")
+        {
+            msg_sound[page] = snd_writerMee6_tense;
+            msg_face[page] = spr_dialogface_m6_scared;
+            _candraw = false;
+        }
 	}
 	if (string_char_at(msg[page], (c - 1)) == "~" && string_char_at(msg[page], c) != "\\")
 		_candraw = false;

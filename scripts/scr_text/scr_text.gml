@@ -838,26 +838,32 @@ function textdata()
 	text_set($"battle_bubble_mee6_{z}_{i++}", ":Y[Spare];D me.");
 		// TROLLFACE's battle
     text_set("battle_enemy_name_troll", "TROLLFACE");
-	text_set("battle_main_troll", "* (TROLLFACE stands in the way.)");
+	text_set("battle_main_troll", "* (.)");
 	i = 0;
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is laughing&at his own jokes.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is laughing uncomfortably loud.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is blatantly&staring at your hips.)"); // Inspired by "Quit staring at my hips" from "EarthBound (MOTHER 2)"
+    text_set($"battle_main_troll_{i++}", "* (TROLLFACE is flashing&an award-losing smile.)"); // Inspired by "Spamton flashes an award-losing smile." from "DELTARUNE: Chapter 2" (2021)
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is blatantly&staring at your hips.)"); // Inspired by "Quit staring at my hips..." from "EarthBound (MOTHER 2)"
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is sharing overly intimate secrets.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is whispering inappropriate compliments.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE is chanting&words in an language&you don't recognize.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE sneezes and&doesn't cover his nose.)"); // Inspired by "Jerry sneezes without covering its nose" from "UNDERTALE
+    text_set($"battle_main_troll_{i++}", "* (TROLLFACE smells like&rubber and Pringles.)"); // References the DIY fleshlight made of sponges, rubber gloves and a Pringles can
+	text_set($"battle_main_troll_{i++}", "* (TROLLFACE sneezes and&doesn't cover his nose.)"); // Inspired by "Jerry sneezes without covering its nose." from "UNDERTALE
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE spits in his&hands and fixes his hair.)");
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE suddenly proposes going somewhere more private.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE does something explicit and acts like&nothing happened.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE exhales deeply.)^3 &* (The smell of sour&milk fills the air.)") // Inspired by "The smell of [...] fills the air" from "UNDERTALE"
-	text_set($"battle_main_troll_{i++}", "* (TROLLFACE starts gently&playing with your hair.)^3 &* (You slap his hand away.)"); // Inspired by Armsguy's "Take Slime"
+    text_set($"battle_main_troll_{i++}", "* (TROLLFACE turns to the audience and laughs.)^3 \\&* (But there is no audience.)"); // Inspired by "Spamton turns to the audience and laughs." and "There is no audience." from "DELTARUNE: Chapter 2" (2021)
+    text_set($"battle_main_troll_{i++}", "* (TROLLFACE starts gently&playing with your hair.)^3 &* (You slap his hand away.)");
+    text_set($"battle_main_troll_{i++}", "* (TROLLFACE suddenly proposes going somewhere more private.)^3 \\&* (You bluntly refuse.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior fills&you with hate and despair.)") // References "[...] fills you with determination" from "UNDERTALE"
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior makes&you question your own moral principles.)");
 	text_set($"battle_main_troll_{i++}", "* (TROLLFACE's behavior makes&you consider legalizing the&death penalty.)");
-	text_set($"battle_main_troll_{i++}", "* (You feel a shiver run&down your spine.)");
-	text_set($"battle_main_troll_{i++}", "* (You feel TROLLFACE's sins crawling on your back.)"); // References "You felt your sins crawling on your back" from "UNDERTALE"
-	text_set($"battle_main_troll_{i++}", "* (You feel hands wrap around your waist from behind.)^3 &* (But no one was there.)");
+    text_set($"battle_main_troll_{i++}", "* (You feel a shiver run&down your spine.)");
+    text_set($"battle_main_troll_{i++}", "* (You feel TROLLFACE's sins crawling on your back.)"); // References "You felt your sins crawling on your back" from "UNDERTALE"|
+    text_set($"battle_main_troll_{i++}", "* (You feel hands wrap around your waist from behind.)^3 &* (But no one was there.)");
+    text_set($"unused_battle_main_troll_{i++}", "* (You stare at TROLLFACE in a threatening manner.)^3 \\&* (TROLLFACE's breathing intensifies.)"); // Inspired by "You leap at Whimsalot in a threatening manner." and "01's breathing intensifies." from "UNDERTALE (2015)
+    text_set($"unused_battle_main_troll_{i++}", "* (The wind is howling...)^3 \\&* (But there is no wind.)"); // References "The wind is howling..." from "UNDERTALE" (2015)
+    // * TROLLFACE winks at you.
 	text_set("battle_act_result_troll_0_0", "* \"TROLLFACE\" :R[19 ATK;D | :B28 DEF];D^3 &* [...]");
     text_set($"battle_bubble_troll_0", "+I1LAUGH OUT LOUD AND DIE INSIDE");
     text_set($"battle_bubble_troll_1", "+I1What the actual fuck?^1 Are you retarded?^1 Kill yourself.");
@@ -1383,29 +1389,31 @@ function textdata()
 	text_set($"event_trollStairs_{z}_{i++}", "* We do not belong here.^1 \\&* This is unsafe territory.");
 	text_set($"event_trollStairs_{z}_{i++}", "* We must exit the :GCorridors;D,^3 not go&down rabbit holes.");
 	text_set($"event_trollStairs_{z}_{i++}", "* Let us turn around.^1 \\&* Nothing of value&awaits us here.");
-	text_set($"unused_event_trollStairs_{z}_{i++}", "* It would be a crime&not to turn around."); // inspired by "turn around, kid. it'd be a crime." from "Stronger Than You (Sans Parody)"
+	text_set($"unused_event_trollStairs_{z}_{i++}", "* It would be a crime&not to turn around."); // Inspired by "turn around, kid. it'd be a crime." from "Stronger Than You (Sans Parody)"
 	z += 1;
 	i = 0;
-    text_set($"event_trollStairs_{z}_{i++}", "* +S3Are you incapable&of listening to a&word I say?!?");
+    text_set($"event_trollStairs_{z}_{i++}", "* +S3Are you incapable&of listening to a&single word I say?!?");
     text_set($"event_trollStairs_{z}_{i++}", "* +S3Nothing of value&awaits us here!!!^1 \\&* Nothing!!!!");
-    text_set($"event_trollStairs_{z}_{i++}", "* +S3Quit acting like a pretentious bastard&and let us...^4 ~4Uh..."); // "pretentious bastard" inspired by "Liar Liar" (1997)
+    text_set($"event_trollStairs_{z}_{i++}", "* +S3Quit acting like a pretentious bastard&and turn aroun...^4 \\~4Uh..."); // "pretentious bastard" inspired by "Liar Liar" (1997)
     text_set($"event_trollStairs_{z}_{i++}", "* ...");
-    text_set($"event_trollStairs_{z}_{i++}", "* I apologize.^1 \\&* I cannot behave&in such a manner.");
-    text_set($"event_trollStairs_{z}_{i++}", "* May I explain myself?");
+    text_set($"event_trollStairs_{z}_{i++}", "* I apologize.^1 \\&* I must not behave&in such a manner.");
+    text_set($"event_trollStairs_{z}_{i++}", "* I must not withhold critical information purely out of fear.");
     text_set($"event_trollStairs_{z}_{i++}", "* A monstrous creature lies imprisoned deep inside this chamber.");
-	text_set($"event_trollStairs_{z}_{i++}", "* His inexcusable, \\&despicable decisions&led him to this place.");
+	text_set($"event_trollStairs_{z}_{i++}", "* His inexcusable, \\&despicable actions&led him to this place.");
     text_set($"event_trollStairs_{z}_{i++}", "* If you proceed along the path you are on now, ..."); // Inspired by "if you keep going the way you are now... you're gonna have a bad time." from "UNDERTALE" (2015)
     text_set($"event_trollStairs_{z}_{i++}", "* ... you will meet him.");
     text_set($"event_trollStairs_{z}_{i++}", "* And he will&traumatize&you,^1 too."); // Inspired by "You should be smiling, too." from "UNDERTALE" (2015)
-    text_set($"event_trollStairs_{z}_{i++}", "* Let us leave this&behind and forget&about him.");
-    text_set($"event_trollStairs_{z}_{i++}", "* Let us not jeopardize our mission for the&sake of curiosity.");
+    text_set($"event_trollStairs_{z}_{i++}", "* Thus,^2 I beg you..."); // Inspired by "So, please. Just let them go. Let Frisk be happy." from "UNDERTALE" (2015)
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us leave him behind and move on to our primary objective."); // Inspired by "Let us erase this pointless world, and move on to the next." from "UNDERTALE" (2015)
     text_set($"event_trollStairs_{z}_{i++}", "* Let us proceed toward the exit of :GCorridors;D.");
-    text_set($"event_trollStairs_{z}_{i++}", "* I am begging you.");
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us not jeopardize our mission for the&sake of curiosity.");
+    text_set($"event_trollStairs_{z}_{i++}", "* Let us go home.");
+    text_set($"unused_event_trollStairs_{z}_{i++}", "* May I explain myself?");
     z += 1;
 	i = 0;
 	text_set($"event_trollStairs_{z}_{i++}", "* ... I refuse to feed your insanity,^3 :@@{name};D...!");
 	text_set($"event_trollStairs_{z}_{i++}", "* ... You are&entirely on&your own...!");
-	// room_corridors_11_troll
+	// 
 	text_set($"room_trollCell_0_0", "* (It's a prison cell.)^3 \\&* (It seems empty.)");
 	text_set($"room_trollCell_1_0", "* (It's another prison cell.)^3 \\&* (It also seems empty.)");
 	text_set($"room_trollCell_2_0", "* (It's another prison cell.)^1 \\&* (It also seems empt()");
@@ -1415,7 +1423,7 @@ function textdata()
 	text_set($"event_troll_{z}_{i++}", "+I1* Hm,^1 that's Weird.^1 \\&* It says Here punching Is...^1^3 *checks notes*^1^3 ... \"ABUSE\"!"); // Inspired by a Twitter thread meme with "Hmm, that's weird. It says right here jokes are supposed to be, *checks notes* 'Funny'."
 	text_set($"event_troll_{z}_{i++}", "+I1* And there It is,^3 Ladies and Gentlemen,^1 World's Biggest retard.^1^3 *slow clap*");
 	text_set($"event_troll_{z}_{i++}", "+I1* Look,^1 kid,^1 I didn't Grab you With the Hand I jerked Off.^1 \\&* Unlike you,^3 I have MORALS."); // Inspired by YandereDev's "I hope he didn’t slap me with the hand that he jerked off with"
-	text_set($"event_troll_{z}_{i++}", "+I1* How I pity Your ignorance.^1 \\&* Your lucky I'm a Nice Guy.^1 \\&* Do you Even know Who I am?");
+	text_set($"event_troll_{z}_{i++}", "+I1* How I pity Your ignorance.^1 \\&* You're lucky I'm a Nice Guy.^1 \\&* Do you Even know Who I am?");
 	text_set($"event_troll_{z}_{i++}", "+I1* I am the MOST FAMOUS&MAN on the INTERNET!^1 \\&* And that's an \\understatement!"); // References the meme of realistic Trollface saying "Hey! You might know me already, but I’m here to introduce myself as the most famous man on the internet."
 	text_set($"event_troll_{z}_{i++}", "+I1* Not only I'm Very Smart^1^3 (my IQ is over 50)^1^3 but I'm also");
     text_set($"event_troll_{z}_{i++}", "+I1* Ah,^1 of Course you're&Offended over MINOR,^3 INCONSEQUENTIAL shit."); // Inspired by YandereDev's "People getting offended over minor, inconsequential shit? Yep, another day on the internet."

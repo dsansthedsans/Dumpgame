@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_creepyTone",
+  "%Name":"snd_jingleFuture_2",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.8300227,
+  "duration":4.0489798,
   "exportDir":"",
-  "name":"snd_creepyTone",
+  "name":"snd_jingleFuture_2",
   "parent":{
     "name":"[!] audio",
     "path":"folders/[!] audio.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_creepyTone.ogg",
+  "soundFile":"snd_jingleFuture_2.mp3",
   "volume":1.0,
 }

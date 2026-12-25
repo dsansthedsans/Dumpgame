@@ -47,11 +47,13 @@ if (con == 5 && exists(thiswriter) == false)
 if (con == 6 && chara.x <= 190)
 {
     global.flag[76] = 2;
+    if (global.flag[75] == 1)
+        global.flag[75] = 0.5;
     chara_change(-1, false, false, true, false, false, true);
     chara_stop();
     writer("event_trollStairs_1", -1, -1);
-    audio_play(snd_stepKnight, false, VOLUME_SOUND, 2 * 1.5);
-    audio_play(snd_impact, false, VOLUME_SOUND, 0.5 * 1);
+    audio_play(snd_stepKnight, false, VOLUME_SOUND, 4);
+    audio_play(snd_impact, false, VOLUME_SOUND, 1);
     shakescreen(2, 2);
     con += 1;
 }

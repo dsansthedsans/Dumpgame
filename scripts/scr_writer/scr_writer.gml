@@ -911,16 +911,20 @@ function TEXT()
                 break;
                 case 1:
                     var i = 0;
-                    msg_face[i] = spr_dialogface_m6_angry;
+                    msg_face[i] = spr_dialogface_m6_angrier;
                     msg_sound[i] = snd_writerMee6_angry;
                     i += 3;
                     msg_face[i] = spr_dialogface_m6_sadTense;
                     msg_sound[i] = snd_writerMee6_tense;
-                    i += 2;
-                    msg_face[i] = spr_dialogface_m6_sad;
-                    i += 1;
-                    msg_face[i] = spr_dialogface_m6_sadTense;
                     i += 3;
+                    msg_face[i] = spr_dialogface_m6_sad;
+                    i += 2;
+                    msg_face[i] = spr_dialogface_m6_sadTense;
+                    i += 1;
+                    msg_face[i] = spr_dialogface_m6_sad;
+                    i += 2;
+                    msg_face[i] = spr_dialogface_m6_sadTense;
+                    i += 1;
                     msg_face[i] = spr_dialogface_m6_sad;
                     /*
                     msg_face[0] = spr_dialogface_m6_sadTense;

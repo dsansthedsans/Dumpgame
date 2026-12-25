@@ -633,6 +633,11 @@ function room_solid()
         }
         image_blend = make_colour_hsv(0, 0, 255 * 0.25);
     }
+    if (room == room_subcorridors_1)
+    {
+        sprite_index = spr_overworld_subcorridors_brick;
+        image_xscale = choose(-1, 1);
+    }
 	if (room == room_corridors_13)
 	{
 		if (x == 10 && y == 300) || (x == 90 && y == 180) || (x == 210 && y == 180) || (x == 130 && y == -5)

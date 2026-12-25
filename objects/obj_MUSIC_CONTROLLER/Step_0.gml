@@ -104,6 +104,16 @@ if (room != room_battle && exists(obj_battle_quicker) == false && room != room_o
                 music_set(2, -1);
             }
         }
+        if (room == room_corridors_11_trollElevator)
+        {
+            music_set(0, -1);
+            var _obj =  obj_event_corridors_trollElevator;
+            if (_obj.altcon == 1)
+            {
+                music_set(1, snd_ambienceElevator, ((1 * (1 - (0.5 * _obj.volumeFactor))) * _obj.sineFactor), , , ((1.5 * (1 - (0.5 * _obj.pitchFactor))) * _obj.sineFactor));
+                global.music_volumetype[1] = VOLUME_SOUND;
+            }
+        }
 		// CAPTCHA 3
 		if (room == room_corridors_14 && chara_murder() < 2)
 		{
